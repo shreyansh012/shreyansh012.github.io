@@ -1,0 +1,2345 @@
+{
+ "version": 1,
+ "chunks": [
+  {
+   "source": "site-home",
+   "label": "Home page",
+   "title": "Home page",
+   "url": "https://shreyansh012.github.io/",
+   "kind": "site",
+   "text": "Software engineer · RAG · search · data pipelines. Engineering AI systems you can trust. I build ingestion and retrieval systems. I also build the checks that catch a pipeline that is green but lying. Software Engineer at Elastiq AI, since 2024. See the work Get in touch.",
+   "id": "site-home#0",
+   "words": 48
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Each card carries a chip. The chip says how I can back the claim. All 2026 work here is AI-assisted, with tests and review gates. Over a million tickets in an ingestion project I worked on. Millions of lines of code in the code base I worked on. About two thirds smaller the application's container image, which I helped cut. Hundreds of pull requests reviewed before merge.",
+   "id": "site-work#0",
+   "words": 67
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Numbers are rounded on purpose. Some are my own account of the work, not a record I can show.",
+   "id": "site-work#1",
+   "words": 19
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Ingestion that restarts where it stopped: I built a code-ingestion pipeline on Argo Workflows. Parsing, embedding and indexing are separate stages. Embedding is the paid step that turns text into numbers for search. If a worker crashes, the paid work is kept, and the restart picks up where it stopped.",
+   "id": "site-work#2",
+   "words": 50
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Never pay for the same embedding twice: Each piece of text gets an id built from its content. Vectors are reused across versions, behind a guard that checks the model is the same. Progress is saved in safe steps. I also fixed a bug that re-embedded a whole set of unchanged documents. A re-run on unchanged data reused the stored vectors in one documented run, which I did with a colleague.",
+   "id": "site-work#3",
+   "words": 71
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Search that filters first: I directed the redesign of a vector search index for a code library with many versions. It holds hundreds of thousands of chunks. Vectors are half size, and filters now run inside the vector query. Before, filters ran after the nearest hits were fetched, so narrow searches returned almost nothing. The rebuild script shows a dry run first.",
+   "id": "site-work#4",
+   "words": 62
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Answers that get graded: I built an evaluation suite for code answers. It has frozen question sets, must-mention checks, checks for made-up file paths and checks for tools that do not exist. A pass bar decides each result. I reported an honest first pass, then a fix cycle.",
+   "id": "site-work#5",
+   "words": 48
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Code tools for AI agents: I built tools that let an AI agent trace a flow, find what a change reaches, fetch source and search exact text. Every tool has hard limits and says why it stopped. A routing rule sends code questions to the code tools. Before the rule, sampled code questions had used the wrong tools. Extraction workers for Java, TypeScript, JavaScript and C# feed one code graph behind them. Invented example. Not real code. proven: an exact match. by convention: the names match, but nothing proves it. unknown: no match found.",
+   "id": "site-work#6",
+   "words": 94
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Failures that looked like success: I found and fixed runs that said success after they had failed. Nightly search-index backups had never worked. An access error stayed hidden because the success test searched the log for the word \"error\". Loads showed success with empty data. A failed parse wiped data. A workflow said it passed after a failure. Retries never ran.",
+   "id": "site-work#7",
+   "words": 61
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "Delivery that fails closed: I packaged the product for customer-hosted delivery. The release pipeline fails closed: a check that cannot run counts as a failure. Each check has a self-test that plants a mistake to prove the check rejects it.",
+   "id": "site-work#8",
+   "words": 40
+  },
+  {
+   "source": "site-work",
+   "label": "Site · Work",
+   "title": "Work, and how each claim is backed",
+   "url": "https://shreyansh012.github.io/#work",
+   "kind": "site",
+   "text": "A model deploy with a gate: I built a Vertex AI pipeline on a public BigQuery dataset. It prepares the data, trains a simple model, tests it and registers it. A new model goes live only if it beats the old one. Models and scores are versioned.",
+   "id": "site-work#9",
+   "words": 47
+  },
+  {
+   "source": "site-skills",
+   "label": "Site · Skill depth",
+   "title": "What I know well, and what I have only used",
+   "url": "https://shreyansh012.github.io/#skills",
+   "kind": "site",
+   "text": "Each skill sits at one level. I keep a skill out of the list when I have not done real work with it.",
+   "id": "site-skills#0",
+   "words": 23
+  },
+  {
+   "source": "site-skills",
+   "label": "Site · Skill depth",
+   "title": "What I know well, and what I have only used",
+   "url": "https://shreyansh012.github.io/#skills",
+   "kind": "site",
+   "text": "Deep: I have built and fixed real systems with these. Python async with trio, Flask, Pydantic, Alembic. Argo Workflows ingestion templates. Kubernetes and Helm. RAG ingestion and retrieval. PostgreSQL advisory locks, row-level security. OpenSearch vector search.",
+   "id": "site-skills#1",
+   "words": 36
+  },
+  {
+   "source": "site-skills",
+   "label": "Site · Skill depth",
+   "title": "What I know well, and what I have only used",
+   "url": "https://shreyansh012.github.io/#skills",
+   "kind": "site",
+   "text": "Strong: Each one has real work behind it. Terraform on AWS. AWS Bedrock. Java. Compiler APIs for code analysis Eclipse JDT, TypeScript compiler API, Roslyn. LLM agent tools and MCP. Docker, GitHub Actions and Bash. Testing with property and golden tests. Google Cloud ML Vertex AI Pipelines, BigQuery, Cloud Storage. Auth and security OIDC, JWT, Keycloak. Connectors for Jira, Confluence, SVN and GitLab.",
+   "id": "site-skills#2",
+   "words": 63
+  },
+  {
+   "source": "site-skills",
+   "label": "Site · Skill depth",
+   "title": "What I know well, and what I have only used",
+   "url": "https://shreyansh012.github.io/#skills",
+   "kind": "site",
+   "text": "Used: I have worked with these, but I am not an expert. React. FastAPI. Neo4j and Cypher a first integration and a prototype. GraphQL. C# and .NET. PyArrow and DuckDB. Redis. SonarQube and AI review bots. GitHub Copilot and Claude Code, as tools. Cloud SQL and other hosted databases evaluation and planning only.",
+   "id": "site-skills#3",
+   "words": 53
+  },
+  {
+   "source": "site-skills",
+   "label": "Site · Skill depth",
+   "title": "What I know well, and what I have only used",
+   "url": "https://shreyansh012.github.io/#skills",
+   "kind": "site",
+   "text": "How I work: AI-assisted, with tests and review gates. I direct the work, decide, review, merge and apply. I review my own pull requests as if someone else wrote them. I write the test first.",
+   "id": "site-skills#4",
+   "words": 35
+  },
+  {
+   "source": "site-demos",
+   "label": "Site · Demos and notes",
+   "title": "Small demos on public data",
+   "url": "https://shreyansh012.github.io/#demos",
+   "kind": "site",
+   "text": "Original code and public data only. Each demo is AI-assisted, with tests and review gates. Each one has tests and a decision log.",
+   "id": "site-demos#0",
+   "words": 23
+  },
+  {
+   "source": "site-demos",
+   "label": "Site · Demos and notes",
+   "title": "Small demos on public data",
+   "url": "https://shreyansh012.github.io/#demos",
+   "kind": "site",
+   "text": "fan-out-ingest: A pipeline that fans work out across many workers and restarts where it stopped. Built on synthetic data. The Argo file is documentation only.",
+   "id": "site-demos#1",
+   "words": 25
+  },
+  {
+   "source": "site-demos",
+   "label": "Site · Demos and notes",
+   "title": "Small demos on public data",
+   "url": "https://shreyansh012.github.io/#demos",
+   "kind": "site",
+   "text": "code-graph-lab: Links between pieces of code that say how sure they are: proven, by convention or unknown. Built on a public sample app.",
+   "id": "site-demos#2",
+   "words": 23
+  },
+  {
+   "source": "site-demos",
+   "label": "Site · Demos and notes",
+   "title": "Small demos on public data",
+   "url": "https://shreyansh012.github.io/#demos",
+   "kind": "site",
+   "text": "rag-eval-bench: Pass bars and a no-regression gate for retrieval answers. Built on public documents.",
+   "id": "site-demos#3",
+   "words": 14
+  },
+  {
+   "source": "site-demos",
+   "label": "Site · Demos and notes",
+   "title": "Small demos on public data",
+   "url": "https://shreyansh012.github.io/#demos",
+   "kind": "site",
+   "text": "vertex-gate: A model deploy on Vertex AI that goes live only when its score beats the last version. The gate logic has tests. The Vertex AI files are documentation only.",
+   "id": "site-demos#4",
+   "words": 30
+  },
+  {
+   "source": "site-demos",
+   "label": "Site · Demos and notes",
+   "title": "Small demos on public data",
+   "url": "https://shreyansh012.github.io/#demos",
+   "kind": "site",
+   "text": "museum-search-lab: Search with a \"less of this\" option. Built on public museum data.",
+   "id": "site-demos#5",
+   "words": 13
+  },
+  {
+   "source": "site-demos",
+   "label": "Site · Demos and notes",
+   "title": "Small demos on public data",
+   "url": "https://shreyansh012.github.io/#demos",
+   "kind": "site",
+   "text": "Notes: Pipelines that lie. An essay about failures that looked like success, and how to catch them.",
+   "id": "site-demos#6",
+   "words": 17
+  },
+  {
+   "source": "site-contact",
+   "label": "Site · Contact",
+   "title": "Say hello",
+   "url": "https://shreyansh012.github.io/#contact",
+   "kind": "site",
+   "text": "Email is the best way to reach me. arorashreyansh02@gmail.com. AI-assisted, with tests and review gates. No cookies. No tracking. System fonts only.",
+   "id": "site-contact#0",
+   "words": 22
+  },
+  {
+   "source": "linkedin-headline",
+   "label": "LinkedIn · Headline",
+   "title": "Headline",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "Software Engineer · RAG, Data Pipelines and AI Infrastructure | Google Cloud Professional Data Engineer",
+   "id": "linkedin-headline#0",
+   "words": 15
+  },
+  {
+   "source": "linkedin-about",
+   "label": "LinkedIn · About",
+   "title": "About",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "I build pipelines, retrieval systems and developer tools for AI. My work spans code ingestion on Argo Workflows, retrieval quality and evaluation, compiler-based code analysis for AI agents, and work on the Kubernetes and Terraform platform they run on. A theme runs through this work: systems that fail honestly. I have found and fixed pipelines that reported success after they had quietly failed. I also built an evaluation suite for code answers. I work AI-assisted, with tests and review gates. I hold the Google Cloud Professional Data Engineer certification.",
+   "id": "linkedin-about#0",
+   "words": 89
+  },
+  {
+   "source": "linkedin-experience-elastiq-ai",
+   "label": "LinkedIn · Elastiq AI",
+   "title": "Experience: Elastiq AI",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "At Elastiq AI, the role is Software Engineer. Dates: Nov 2024 to Present. Built a restartable code-ingestion pipeline on Argo Workflows, with parse, embed and ingest as separate stages. A crashed pod resumes without paying for embeddings twice. Directed the redesign of a vector search index for a multi-version code library. Moved filtering inside the vector query and re-sharded the index. Built compiler-based extraction workers for Java, TypeScript/JavaScript and C#, feeding one code graph.",
+   "id": "linkedin-experience-elastiq-ai#0",
+   "words": 74
+  },
+  {
+   "source": "linkedin-experience-elastiq-ai",
+   "label": "LinkedIn · Elastiq AI",
+   "title": "Experience: Elastiq AI",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "Built an evaluation suite for code answers, with frozen question sets and pass bars. Moved workflow pods to least privilege. Built a Vertex AI (Kubeflow) pipeline on a public BigQuery dataset, with a metric-gated model deploy. Fixed several classes of failure that looked like success, including nightly search snapshots that had never worked and a workflow that reported success after a failure. Designed the ingestion pipeline for a visual search product, with a catalogue of millions of items.",
+   "id": "linkedin-experience-elastiq-ai#1",
+   "words": 78
+  },
+  {
+   "source": "linkedin-experience-elastiq-ai",
+   "label": "LinkedIn · Elastiq AI",
+   "title": "Experience: Elastiq AI",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "Acted as lead of a small engineering team during a leadership transition. Packaged the product for customer-hosted delivery, with a fail-closed release pipeline.",
+   "id": "linkedin-experience-elastiq-ai#2",
+   "words": 23
+  },
+  {
+   "source": "linkedin-experience-orgzit",
+   "label": "LinkedIn · Orgzit",
+   "title": "Experience: Orgzit",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "At Orgzit, the role was Software Developer. Dates: Jan 2023 to Nov 2024.",
+   "id": "linkedin-experience-orgzit#0",
+   "words": 13
+  },
+  {
+   "source": "linkedin-experience-xebia",
+   "label": "LinkedIn · Xebia",
+   "title": "Experience: Xebia",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "At Xebia, the role was DevOps Intern. Dates: Jul to Sep 2022.",
+   "id": "linkedin-experience-xebia#0",
+   "words": 12
+  },
+  {
+   "source": "linkedin-skills-add-in-this-order",
+   "label": "LinkedIn · Skills",
+   "title": "Skills (add in this order)",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "Python, RAG, Argo Workflows, Kubernetes, PostgreSQL, OpenSearch, Terraform, Docker, Java, TypeScript, AWS Bedrock, Vertex AI, Neo4j, CI/CD",
+   "id": "linkedin-skills-add-in-this-order#0",
+   "words": 17
+  },
+  {
+   "source": "linkedin-certification",
+   "label": "LinkedIn · Certification",
+   "title": "Certification",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "Google Cloud Professional Data Engineer. Issued Jan 2025. Expires Jan 2027. Credential ID: 822e6e19-30e1-4149-afbc-f03135c11e09 Credential URL: https://www.credly.com/earner/earned/badge/822e6e19-30e1-4149-afbc-f03135c11e09",
+   "id": "linkedin-certification#0",
+   "words": 17
+  },
+  {
+   "source": "linkedin-education",
+   "label": "LinkedIn · Education",
+   "title": "Education",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "SRM University. B.Tech, Computer Science, DevOps specialisation. 2019 to 2023.",
+   "id": "linkedin-education#0",
+   "words": 10
+  },
+  {
+   "source": "linkedin-honors-and-awards",
+   "label": "LinkedIn · Honors and awards",
+   "title": "Honors and awards",
+   "url": "https://www.linkedin.com/in/shreyansh-arora",
+   "kind": "linkedin",
+   "text": "X-Mirage Quizathon, 1st place, Xebia, Nov 2022. Ace of Initiatives Award (DevOps Intern), Xebia, Jul 2022.",
+   "id": "linkedin-honors-and-awards#0",
+   "words": 16
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie",
+   "title": "Pipelines that lie",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "A data pipeline can show all green while it is silently wrong. I have come to think this is the normal failure, not the rare one. Loud failures get fixed. Quiet ones get trusted. None of this is new. Many people have written about it. I am writing it down because I find it useful to name the patterns plainly. Each example below is an invented example, not a real system. My thesis is short. Engineering for trust means making failure loud, honest and testable.",
+   "id": "essay#0",
+   "words": 85
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Six ways a green pipeline lies",
+   "title": "Six ways a green pipeline lies",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "1. The success check that looks for the word \"error\". Say a job writes a log, and a wrapper decides success by searching the log for \"error\". The job then hits \"Access denied\" when it reads its input. The word \"error\" never appears. The wrapper sees none, and reports success. The check was built around one failure phrase, and the world had another.",
+   "id": "essay#1",
+   "words": 63
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Six ways a green pipeline lies",
+   "title": "Six ways a green pipeline lies",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "2. The job that has never run. Say a scheduled job was set up, but its trigger was never enabled. Nothing ran. The dashboard shows the last status as success, because the last status is empty and empty is read as fine. Silence looks the same as health.",
+   "id": "essay#2",
+   "words": 48
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Six ways a green pipeline lies",
+   "title": "Six ways a green pipeline lies",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "3. The stage that drops rows and still exits 0. Say a parsing stage reads a file and skips any row it cannot parse. It logs a warning and carries on. At the end it exits with code zero (a number a program returns when it ends; 0 means no crash). Half the rows may be gone. The exit code only said the program did not crash.",
+   "id": "essay#3",
+   "words": 67
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Six ways a green pipeline lies",
+   "title": "Six ways a green pipeline lies",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "4. Retries that never run. Say a job may retry only within one hour of its first attempt. The first attempt hangs for the full hour, then fails. The retry window has already closed, so no retry happens. The setting exists. The protection does not.",
+   "id": "essay#4",
+   "words": 45
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Six ways a green pipeline lies",
+   "title": "Six ways a green pipeline lies",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "5. Counting a file as processed after a failed transaction. Say a loader writes rows to a database inside a transaction (a group of writes that all succeed or all get undone). The loader marks the file as done before the commit, and the marker is stored outside the transaction. The commit then fails and the rows are undone, but the marker stays. The file is now counted as processed and will never be picked up again.",
+   "id": "essay#5",
+   "words": 77
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Six ways a green pipeline lies",
+   "title": "Six ways a green pipeline lies",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "6. The workflow that reports success after a failure. Say a workflow has three steps, and step two fails. Step three is set to run \"always\", to clean up. The workflow's final status is taken from the last step. Cleanup succeeds, so the whole run is green. These six look different. They share one cause. Each check measured something nearby instead of the thing that matters.",
+   "id": "essay#6",
+   "words": 66
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · What I do about it",
+   "title": "What I do about it",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "Fail closed. If a check cannot tell whether things went well, it should say they did not. Unknown is not success. A missing log, an empty status, an unreadable result: all of these should stop the line, not wave it through. The cost is a few false alarms. I will take that trade.",
+   "id": "essay#7",
+   "words": 53
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · What I do about it",
+   "title": "What I do about it",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "Count rows in and out. Every stage should know how many records came in and how many went out, and it should account for the difference. Some rows are dropped on purpose, and that is fine, if the count says so. A stage that cannot explain its own difference has not finished.",
+   "id": "essay#8",
+   "words": 52
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · What I do about it",
+   "title": "What I do about it",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "Plant a known failure and prove the check catches it. A check that has never failed has never been shown to work. So I put a deliberate fault into a self-test: a file the job cannot read, a row that cannot parse, a step that is forced to fail. Then I confirm the pipeline goes red. If it stays green, I have found a lying check before it found me. This is the single most useful habit on the list. The same goes for AI-written code. A review step that cannot reject anything is worth nothing.",
+   "id": "essay#9",
+   "words": 96
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · What I do about it",
+   "title": "What I do about it",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "Record what each run actually used. For every run, write down the inputs it read, the version of the code, the settings, and the time. Not what was meant to be used. What was used. When a result looks odd later, that record turns a guess into a lookup.",
+   "id": "essay#10",
+   "words": 49
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · What I do about it",
+   "title": "What I do about it",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "Label confidence: proven, inferred, unknown. When I report on a pipeline, I tag each claim. Proven means I saw it happen, with evidence. Inferred means it follows from something I saw, but I did not see it directly. Unknown means I have not checked. Most bad status reports mix these three into one confident voice. Keeping them apart is a small habit that prevents big surprises.",
+   "id": "essay#11",
+   "words": 66
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · What I do about it",
+   "title": "What I do about it",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "Separate \"the job ran\" from \"the result is right\". These are two questions with two answers. The first is about execution. The second is about the output. A green tick can honestly answer the first. Only a check on the output can answer the second. Use row counts, value ranges, and totals that must match. Add a sample that a person looks at. I report the two answers side by side, never merged into one light.",
+   "id": "essay#12",
+   "words": 76
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Questions to ask of any pipeline",
+   "title": "Questions to ask of any pipeline",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "What does \"success\" actually test? Execution, or output? What happens if the check itself cannot run? Does it fail closed? Has this check ever been seen to fail, on purpose, in a test? How many records went in, how many came out, and where is the difference explained? If a retry is configured, can it really fire? What does it count from? Is \"done\" recorded in the same transaction as the work it describes?",
+   "id": "essay#13",
+   "words": 74
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Questions to ask of any pipeline",
+   "title": "Questions to ask of any pipeline",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "If one step fails, can a later step overwrite the final status? Has every scheduled job run at least once, and how do I know? What did the last run actually use, and where is that written down? Which of my claims about this pipeline are proven, which inferred, which unknown?",
+   "id": "essay#14",
+   "words": 51
+  },
+  {
+   "source": "essay",
+   "label": "Essay · Pipelines that lie · Questions to ask of any pipeline",
+   "title": "Questions to ask of any pipeline",
+   "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+   "kind": "essay",
+   "text": "A pipeline you trust should be one that has had the chance to fail in front of you, and did, loudly. If it has never been asked to fail, you do not know yet whether it can.",
+   "id": "essay#15",
+   "words": 37
+  },
+  {
+   "source": "gh-profile",
+   "label": "GitHub profile",
+   "title": "Shreyansh Arora",
+   "url": "https://github.com/shreyansh012",
+   "kind": "github",
+   "text": "Software engineer. I work on RAG, search, data pipelines and developer tools for AI.",
+   "id": "gh-profile#0",
+   "words": 14
+  },
+  {
+   "source": "gh-profile",
+   "label": "GitHub profile · Now",
+   "title": "Now",
+   "url": "https://github.com/shreyansh012",
+   "kind": "github",
+   "text": "I build small demos on public data. Each one has a decision log and tests. The work is AI-assisted, with tests and review gates. The demos use public data, public documentation and original code.",
+   "id": "gh-profile#1",
+   "words": 34
+  },
+  {
+   "source": "gh-profile",
+   "label": "GitHub profile · Focus",
+   "title": "Focus",
+   "url": "https://github.com/shreyansh012",
+   "kind": "github",
+   "text": "AI and retrieval: RAG, embeddings, vector search, evaluation, agent tools. Data and platform: PostgreSQL, OpenSearch, Argo Workflows, Kubernetes, Terraform, Docker. Languages: Python, Java, TypeScript/JavaScript, C#, SQL.",
+   "id": "gh-profile#2",
+   "words": 26
+  },
+  {
+   "source": "gh-profile",
+   "label": "GitHub profile · Demos",
+   "title": "Demos",
+   "url": "https://github.com/shreyansh012",
+   "kind": "github",
+   "text": "fan-out-ingest; A resumable fan-out pipeline with a crash-safe resume. The Argo file is documentation only. code-graph-lab; A code graph for an AI agent, with every link labelled proven, inferred or unknown. rag-eval-bench; A retrieval evaluation bench with pass bars checked in CI. vertex-gate; A metric-gated model deploy gate. The Vertex AI files are documentation only. museum-search-lab; A \"less of this\" search over public museum records.",
+   "id": "gh-profile#3",
+   "words": 65
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README",
+   "title": "fan-out-ingest",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "A small pipeline that reads text files, embeds them, and builds a search index. It can crash in the middle and pick up where it left off.",
+   "id": "demo-fan-out-ingest-readme#0",
+   "words": 27
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · What this demo shows",
+   "title": "What this demo shows",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "The text files are split into shards (the fan-out). Each shard goes through three separate stages, parse then embed then load, and the shard results are merged into one index at the end (the reduce). Each chunk of text gets an id that is a hash of its content plus the embedder's name, so a vector that was already computed is looked up, not computed again, and the run prints a counter of vectors computed and vectors reused. Every file the pipeline writes is saved with write-temp-then-rename, and the tests crash the embed stage on purpose, resume, and check that no chunk was embedded twice and that the final index is identical to an uninterrupted run.",
+   "id": "demo-fan-out-ingest-readme#1",
+   "words": 116
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · How to run it",
+   "title": "How to run it",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "You need Python 3.11 or newer. There is nothing to install. It needs no network, no GPU and no key. Run the tests: python -m unittest discover -s tests -v Run the crash-and-resume demo. It does an uninterrupted run, then a run that crashes on purpose, then a resume, then one more run, and compares the indexes: python -m fan_out_ingest demo Run the pipeline yourself, twice. The second run computes nothing: python -m fan_out_ingest run --work work python -m fan_out_ingest run --work work",
+   "id": "demo-fan-out-ingest-readme#2",
+   "words": 83
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · How to run it",
+   "title": "How to run it",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "Search the index (a toy search that matches shared words): python -m fan_out_ingest query \"river lantern harbor\" --index work/index.json Run one stage of one shard, as a workflow engine would: python -m fan_out_ingest stage parse --shard 0 --work work On Windows, the same commands work in PowerShell. Use python or py.",
+   "id": "demo-fan-out-ingest-readme#3",
+   "words": 51
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · How to run it > What the demo prints",
+   "title": "What the demo prints",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "This is real output from one run of the demo on the shipped sample text. Your counters will match, because the text and the embedder are fixed.",
+   "id": "demo-fan-out-ingest-readme#4",
+   "words": 27
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · How to run it > What the demo prints",
+   "title": "What the demo prints",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "Step 1. Reference run: no crash. documents=12 shards=4 chunks=123 unique_chunks=101 embeddings computed=101 reused=6 Step 2. Second work folder. The embedder fails on call 20. CRASH: injected failure on embed call 20 vectors safely on disk: 19 Step 3. Resume in the same work folder. embeddings computed=82 reused=25 Step 4. Run again. Nothing is left to compute. embeddings computed=0 reused=107 RESULT: OK",
+   "id": "demo-fan-out-ingest-readme#5",
+   "words": 61
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · How to run it > What the demo prints",
+   "title": "What the demo prints",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "How to read the counters. 101 different chunk texts exist, and each is computed once: 19 before the crash plus 82 after it. The \"reused\" count is higher than 19 because the same footer text shows up in many documents. After one shard has stored its vector, the other shards find it in the store.",
+   "id": "demo-fan-out-ingest-readme#6",
+   "words": 55
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · The pieces",
+   "title": "The pieces",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "fan_out_ingest/pipeline.py; The stages: split into shards, parse, embed, load, reduce. fan_out_ingest/embedder.py; A local embedder that hashes words. No model download. fan_out_ingest/store.py; Atomic file writes and the vector store. fan_out_ingest/faults.py; A wrapper that fails on a chosen call. Used by the demo and the tests. deploy/argo-workflow-template.yaml; The same stages as an Argo Workflows fan-out. Documentation only. tests/; 42 unit tests. Standard library only. DECISIONS.md; Why each choice was made, and what I turned down. DATA.md; Where the sample text comes from.",
+   "id": "demo-fan-out-ingest-readme#7",
+   "words": 80
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · About the Argo file",
+   "title": "About the Argo file",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "deploy/argo-workflow-template.yaml shows how the same stages would look in Argo Workflows. It is documentation. I did not run it here, and I did not check it against a cluster. The tests only check that the stage names in it match the commands this program has.",
+   "id": "demo-fan-out-ingest-readme#8",
+   "words": 45
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · What this does NOT prove",
+   "title": "What this does NOT prove",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "It does not prove a real crash is survived. The crash is an exception thrown from the embedder. A killed process, a full disk or a power cut can behave differently. The tests copy the leftover temp files a killed process would leave, but they do not kill anything.",
+   "id": "demo-fan-out-ingest-readme#9",
+   "words": 49
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · What this does NOT prove",
+   "title": "What this does NOT prove",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "It does not prove safety with many workers at once. The runner handles shards one by one. If many workers write to one store at the same time, two of them can compute the same new chunk. A real setup needs a store that writes only if the id is absent. See DECISIONS.md, entry 8. It does not prove the speed-up of a fan-out. Nothing here runs in parallel. It does not prove good search. The embedder counts shared words. It does not understand meaning.",
+   "id": "demo-fan-out-ingest-readme#10",
+   "words": 85
+  },
+  {
+   "source": "demo-fan-out-ingest-readme",
+   "label": "Demo fan-out-ingest · README · What this does NOT prove",
+   "title": "What this does NOT prove",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "kind": "demo",
+   "text": "It does not prove anything about real data. The sample text is synthetic. I tried to fetch public-domain books and the source was down, so none are included. See DATA.md. The counters are counts, not money. There is no cost model here. The Argo file is untested. No flush of the folder entry. After a rename, a power cut might still lose that one rename on some systems. AI-assisted, with tests and review gates.",
+   "id": "demo-fan-out-ingest-readme#11",
+   "words": 74
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log",
+   "title": "Decision log",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Each entry: what I chose, why, and what I did not choose.",
+   "id": "demo-fan-out-ingest-decisions#0",
+   "words": 12
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 1. Chunk ids are a hash of the text plus the embedder identity",
+   "title": "1. Chunk ids are a hash of the text plus the embedder identity",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: id = sha256(embedder identity + newline + chunk text). The. identity is the embedder name and its settings, for example hashing-v1/dim=64. Why: The same text with the same embedder always gives the same id. So. a stored vector can be found by id, and no embedding is paid for twice. If I change the embedder or its size, every id changes, so old vectors are never mixed with new ones. Rejected: Ids made of file name and position (doc_03#5). One edit.",
+   "id": "demo-fan-out-ingest-decisions#1",
+   "words": 82
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 1. Chunk ids are a hash of the text plus the embedder identity",
+   "title": "1. Chunk ids are a hash of the text plus the embedder identity",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "near the start of a file moves every later position, and all those vectors would be thrown away for nothing. Ids from the text alone were also rejected: two embedders would then fight over the same id.",
+   "id": "demo-fan-out-ingest-decisions#2",
+   "words": 37
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 2. The vector store is the cache. The embed stage checks it every time",
+   "title": "2. The vector store is the cache. The embed stage checks it every time",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: The embed stage always asks the store \"do I have this id?\". It does not trust a \"stage done\" marker. Why: The store is what the later stages read. After a crash, the vectors. saved before the crash are found and counted as reused. The run reports computed and reused counters from these checks. Rejected: Skipping the whole embed stage when a marker file exists. A. second run would then report nothing about reuse, and a damaged vector file would never be noticed.",
+   "id": "demo-fan-out-ingest-decisions#3",
+   "words": 84
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 3. Every file is written with write-temp-then-rename",
+   "title": "3. Every file is written with write-temp-then-rename",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: Write to a temp file in the same folder, flush it to disk,. then os.replace it onto the real name. Why: A rename inside one folder is a single step. A reader sees the old. file or the new file, never half a file. A crash can leave a stray .tmp file. The code never reads those, so they do no harm. Rejected: Writing straight to the final name. A crash in the middle. leaves a cut-off file that looks real.",
+   "id": "demo-fan-out-ingest-decisions#4",
+   "words": 82
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 3. Every file is written with write-temp-then-rename",
+   "title": "3. Every file is written with write-temp-then-rename",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Known gap: I do not flush the folder entry itself. A power cut right. after a rename could still lose that one rename on some systems. Windows does not offer a simple way to do it, and the demo is not built for that.",
+   "id": "demo-fan-out-ingest-decisions#5",
+   "words": 44
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 4. One file per vector",
+   "title": "4. One file per vector",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: vectors/<id>.json, one file per chunk. Why: Each write is small and atomic on its own. A crash loses at most. the chunk in flight. Reading is a plain file lookup by id. Rejected: One big vectors file, rewritten after each chunk (slow, and a. crash mid-write is the thing we are guarding against). A SQLite file would work well, but the files are easier to look at and need no extra thinking for a reader.",
+   "id": "demo-fan-out-ingest-decisions#6",
+   "words": 76
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 5. A damaged vector file counts as missing",
+   "title": "5. A damaged vector file counts as missing",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: If a vector file is unreadable, has the wrong embedder name or. has the wrong length, the store returns \"not found\". The embed stage computes it again. Why: Atomic writes make damage unlikely, but a disk can still fail. Recomputing one vector is cheap. Using a wrong vector silently is not. Rejected: Raising an error and asking a person to fix the folder.",
+   "id": "demo-fan-out-ingest-decisions#7",
+   "words": 64
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 6. Stage checkpoints carry a hash of their input",
+   "title": "6. Stage checkpoints carry a hash of their input",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: The parse and load checkpoints store a hash of what they were. built from. A stage is skipped only if the hash matches the current input. Why: If a text file changes, its shard is parsed again. Nothing stale is. reused by mistake. Unchanged shards are skipped. Rejected: Skipping when the file exists. That serves stale results after. any edit to the data.",
+   "id": "demo-fan-out-ingest-decisions#8",
+   "words": 64
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 7. The final index does not contain run counters",
+   "title": "7. The final index does not contain run counters",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: index.json holds only chunks, vectors and sources, sorted by. id. The counters go to the console report. Why: This makes the claim testable. A run that crashed and resumed must. give the same bytes as a run that never crashed. Counters differ between those runs, so they cannot live in the index. The shard count does not change the index either (a test checks it). Rejected: Writing the counters and a timestamp into the index. It is. handy, but then the files can never be compared byte for byte.",
+   "id": "demo-fan-out-ingest-decisions#9",
+   "words": 90
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 8. The Python runner goes shard by shard. Argo is shown as documentation",
+   "title": "8. The Python runner goes shard by shard. Argo is shown as documentation",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: The runner loops over shards in one process. The Argo. WorkflowTemplate in deploy/ shows the same stages as a fan-out. I did not run it. Why: The brief needs a demo that runs anywhere with no cluster. One.",
+   "id": "demo-fan-out-ingest-decisions#10",
+   "words": 39
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 8. The Python runner goes shard by shard. Argo is shown as documentation",
+   "title": "8. The Python runner goes shard by shard. Argo is shown as documentation",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "process also avoids a race. With real parallel workers, two of them can both miss the same chunk text and both compute it. A real deployment would need a store with \"write only if absent\", or would assign each distinct chunk text to one worker. I did not build that. Rejected: Threads inside the runner. They would add the race above,. while an embedder that only uses the CPU gains nothing from threads in Python.",
+   "id": "demo-fan-out-ingest-decisions#11",
+   "words": 75
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 9. The crash is simulated with an exception",
+   "title": "9. The crash is simulated with an exception",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: FlakyEmbedder raises InjectedCrash on a chosen call. The. tests then run the pipeline again in the same folder. Why: It is exact, repeatable and works the same on Windows and Linux. The test can say \"crash on call 12\" and then check what is on disk. Rejected: Killing a real process at a random time. It is a more.",
+   "id": "demo-fan-out-ingest-decisions#12",
+   "words": 60
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 9. The crash is simulated with an exception",
+   "title": "9. The crash is simulated with an exception",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "realistic test, but it is slow and its result changes from run to run. The tests also leave stray temp files by hand to copy what a killed process leaves behind.",
+   "id": "demo-fan-out-ingest-decisions#13",
+   "words": 31
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 10. A toy embedder, and the standard library only",
+   "title": "10. A toy embedder, and the standard library only",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: HashingEmbedder hashes words into buckets. No model, no. packages. Why: The demo is about the pipeline, not about embedding quality. A. hash embedder gives the same numbers on every machine, so tests can compare files byte for byte. It runs offline, and it needs no key and no account. Rejected: A real model. It needs a download, may give slightly. different numbers on different hardware, and would hide what this demo is trying to show.",
+   "id": "demo-fan-out-ingest-decisions#14",
+   "words": 76
+  },
+  {
+   "source": "demo-fan-out-ingest-decisions",
+   "label": "Demo fan-out-ingest · decision log · 11. Bad input stops the run with a clear message",
+   "title": "11. Bad input stops the run with a clear message",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: run and stage exit with code 2 when the data folder has no. .txt files. A file that is not valid UTF-8 gives a one-line error. A byte order mark at the start of a file is dropped. reduce refuses a load output that no longer matches the current data. Why: A typo in --data must not look like success. A stale index must not. be written without a warning. Rejected: Writing an empty index and exiting 0. Reading with plain. utf-8, which keeps the mark inside the chunk text and id.",
+   "id": "demo-fan-out-ingest-decisions#15",
+   "words": 93
+  },
+  {
+   "source": "demo-fan-out-ingest-data",
+   "label": "Demo fan-out-ingest · data notes · What is in data/synthetic/",
+   "title": "What is in data/synthetic/",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Twelve small text files. They are synthetic. A script made them: python -m fan_out_ingest make-data The script is fan_out_ingest/synthetic.py. It picks random words from a list of 55 plain English words. The seed is fixed (2026), so the same command writes the same files every time. The text has no meaning. It is not taken from any real source, so there is no source URL and no outside licence. The files fall under this repository's MIT licence.",
+   "id": "demo-fan-out-ingest-data#0",
+   "words": 77
+  },
+  {
+   "source": "demo-fan-out-ingest-data",
+   "label": "Demo fan-out-ingest · data notes · What is in data/synthetic/",
+   "title": "What is in data/synthetic/",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Every file ends with the same two paragraphs. This is on purpose. It lets the demo show one stored vector being reused for many documents.",
+   "id": "demo-fan-out-ingest-data#1",
+   "words": 25
+  },
+  {
+   "source": "demo-fan-out-ingest-data",
+   "label": "Demo fan-out-ingest · data notes · Real public data: not used",
+   "title": "Real public data: not used",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "I tried to fetch public-domain books from Project Gutenberg (https://www.gutenberg.org/cache/epub/<id>/pg<id>.txt). The site answered HTTP 503 (\"Temporarily Down for Maintenance\") on every try, so I have no Gutenberg text in this repository. I did not copy text from anywhere else. If you want to use real books, download them yourself and put the .txt files in any folder. Then run: python -m fan_out_ingest run --data path/to/folder --work work",
+   "id": "demo-fan-out-ingest-data#2",
+   "words": 67
+  },
+  {
+   "source": "demo-fan-out-ingest-data",
+   "label": "Demo fan-out-ingest · data notes · Real public data: not used",
+   "title": "Real public data: not used",
+   "url": "https://github.com/shreyansh012/fan-out-ingest/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Check the licence of each text before you share it. Project Gutenberg states the rules for its books on each book page.",
+   "id": "demo-fan-out-ingest-data#3",
+   "words": 22
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · What this demo shows",
+   "title": "What this demo shows",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "It reads Python source with the ast module and builds a graph of modules, classes and functions, joined by defines, imports and calls edges. Every edge carries a trust label (proven, inferred or unknown) so a reader can see which links are solid and which are guesses. Four query tools with hard caps (trace_flow, find_reach, get_source, search_text) keep their output small and always say why they stopped. AI-assisted, with tests and review gates.",
+   "id": "demo-code-graph-lab-readme#0",
+   "words": 73
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · Trust labels",
+   "title": "Trust labels",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "proven; The target was found exactly; A call to a function defined in the same module. A call through import or from ... import. inferred; A name match that could be wrong. Every candidate is kept, one edge each; obj.step() matches every method called step. unknown; The target could not be found inside the graph; len(x), os.getcwd(), or a call on a plain variable. The edge has a note that says why.",
+   "id": "demo-code-graph-lab-readme#1",
+   "words": 72
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · Trust labels",
+   "title": "Trust labels",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "Calls into libraries outside the graph are unknown. Their import line is still proven, because the source names the module exactly.",
+   "id": "demo-code-graph-lab-readme#2",
+   "words": 21
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · How to run",
+   "title": "How to run",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "You need Python 3.11 or newer. There is nothing to install. By default the graph covers two things: the standard library json package (found through the running interpreter) and the small examples/minishop package in this repository. To read other packages, pass folders that are Python packages. The folder name becomes the package name, so it must be a valid Python name. A relative path such as . is fine; it is turned into the full path first:",
+   "id": "demo-code-graph-lab-readme#3",
+   "words": 77
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · How to run",
+   "title": "How to run",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "Names can be full ids (json.decoder.JSONDecoder.decode) or a short tail that is unique (minishop.report.render). An unknown or ambiguous name prints an error and exits with code 2.",
+   "id": "demo-code-graph-lab-readme#4",
+   "words": 27
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · How to run > The caps",
+   "title": "The caps",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "trace_flow; --max-depth, --max-nodes; 3, 50; 12, 500; complete, node_cap, depth_cap. find_reach; --max-nodes; 50; 500; complete, node_cap. get_source; --max-lines; 60; 200; complete, line_cap. search_text; --max-hits; 20; 100; complete, hit_cap. Asking for more than the hard limit is not an error. The tool uses the hard limit and lists the option in limits.clamped. Every query result (trace, reach, source, search, list, summary) has counts and stop_reason. dump writes the whole graph with no caps.",
+   "id": "demo-code-graph-lab-readme#5",
+   "words": 72
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · How to run > The caps",
+   "title": "The caps",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "The caps bound how much is returned. They do not bound run time. See the limits below for search.",
+   "id": "demo-code-graph-lab-readme#6",
+   "words": 19
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · How to run > Sample output",
+   "title": "Sample output",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "python -m code_graph_lab trace minishop.report.render --max-depth 3 finds 14 nodes and 24 edges: 3 proven, 12 inferred, 9 unknown, and it stops with complete. Part of the edge list: Nodes that start with ? are calls that could not be resolved. Nodes that start with ext: are modules outside the graph.",
+   "id": "demo-code-graph-lab-readme#7",
+   "words": 51
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "It does not run any code. Names that only exist at run time (set with setattr, built from strings, passed in as arguments) are unknown or wrongly inferred. inferred is a guess by method name. It has no type information. It can point at the wrong class and it can miss the right one. Inheritance is not followed. A call to a method that a parent class defines is matched by name, so it is inferred.",
+   "id": "demo-code-graph-lab-readme#8",
+   "words": 76
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "Assigned names are not tracked (assignments, loop variables, with and except targets, lambda arguments). A call to such a name is matched against defs and imports of the same name, so it can be labelled proven when the real target is a different object. Only function and method parameters hide names.",
+   "id": "demo-code-graph-lab-readme#9",
+   "words": 51
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "search_text (the search command) uses Python re. The pattern is limited to 200 characters but nothing stops a pattern that backtracks for a very long time, so a bad pattern can hang the command. Use --literal for plain text. Files are read as UTF-8 (a leading byte order mark is dropped). A coding comment for another encoding is ignored, and bytes that do not decode are replaced. A file that cannot be parsed is listed under skipped and has no calls or defines.",
+   "id": "demo-code-graph-lab-readme#10",
+   "words": 83
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "Imports inside a function are treated as if the whole module had imported the name. When trace reaches the depth limit it still lists edges between nodes it already returned. It cuts only edges that lead to new nodes, and then says depth_cap. complete means no node was left out. proven means the syntax points at one definition. It does not mean the call runs, or that nothing rebinds the name later.",
+   "id": "demo-code-graph-lab-readme#11",
+   "words": 72
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "It has been run on Windows with Python 3.15 and 3.11. The CI file also lists Linux and Python 3.12 and 3.13, which I have not run myself. The only real code it was tried on is the standard library json package and the small demo package. Nothing here says it works well on large code bases. The graph is rebuilt on every command. There is no cache.",
+   "id": "demo-code-graph-lab-readme#12",
+   "words": 68
+  },
+  {
+   "source": "demo-code-graph-lab-readme",
+   "label": "Demo code-graph-lab · README · Files",
+   "title": "Files",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "kind": "demo",
+   "text": "code_graph_lab/builder.py reads source and makes the graph. code_graph_lab/tools.py has the four capped tools, plus list_nodes and summary. code_graph_lab/cli.py is the command line. examples/minishop/ is the demo package. tests/ has golden tests on a tiny fixture package, plus order, cap and edge-case tests. DECISIONS.md explains the choices. DATA.md says where the data comes from. If the golden files need to change after an intended edit, run the tests once with UPDATE_GOLDEN=1 and read the diff before you keep it.",
+   "id": "demo-code-graph-lab-readme#13",
+   "words": 78
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log",
+   "title": "Decision log",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Each entry has the decision, why, and the alternative that was rejected.",
+   "id": "demo-code-graph-lab-decisions#0",
+   "words": 12
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 1. Read syntax only. Never run or import the code.",
+   "title": "1. Read syntax only. Never run or import the code.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: Importing a package runs its code. That can be slow, unsafe or impossible. The ast module only reads text. Rejected: Importing modules and using inspect. It would resolve more names, but it runs unknown code and needs the package to be installed.",
+   "id": "demo-code-graph-lab-decisions#1",
+   "words": 43
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 2. Three trust labels: proven, inferred, unknown.",
+   "title": "2. Three trust labels: proven, inferred, unknown.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: A reader needs to know which links to believe. Plain words are easier to use than a number. Rejected: A confidence score from 0 to 1. The numbers would look exact but nothing backs them.",
+   "id": "demo-code-graph-lab-decisions#2",
+   "words": 36
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 3. Keep every candidate for an inferred call.",
+   "title": "3. Keep every candidate for an inferred call.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: If a call matches three methods, dropping two would hide the real target some of the time. The reader can see the count in the note. Rejected: Picking the \"best\" match. It would turn a guess into something that looks like a fact.",
+   "id": "demo-code-graph-lab-decisions#3",
+   "words": 44
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 4. A call that cannot be resolved becomes a leaf node that starts with ?.",
+   "title": "4. A call that cannot be resolved becomes a leaf node that starts with ?.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: Every edge then has two real ends, so the walk code and the caps stay simple. The leaf also counts toward the node cap, so unknown calls cannot flood the output. Rejected: Leaving the target empty, or dropping unknown edges. Dropping them would make the graph look more complete than it is.",
+   "id": "demo-code-graph-lab-decisions#4",
+   "words": 53
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 5. Calls into code outside the graph are unknown. Imports of it are proven.",
+   "title": "5. Calls into code outside the graph are unknown. Imports of it are proven.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: An import line names its module exactly, so that edge is solid. A call into that module points at code the graph does not hold, so the graph cannot prove where it lands. The note says external or builtin. Rejected: Marking external calls proven. It would blur what the label means.",
+   "id": "demo-code-graph-lab-decisions#5",
+   "words": 52
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 6. A name defined twice in one scope gives several ids and inferred edges.",
+   "title": "6. A name defined twice in one scope gives several ids and inferred edges.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: Code such as a try and except fallback can define one name twice. The first keeps the plain id and later ones get ~2, ~3. A call to the name cannot be pinned to one of them. Rejected: Last definition wins. It is a common runtime result but not always true.",
+   "id": "demo-code-graph-lab-decisions#6",
+   "words": 52
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 7. Follow re-exports through imports.",
+   "title": "7. Follow re-exports through imports.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: A package often imports a name in __init__.py so callers can import it from the package. Following that link keeps those calls proven. The walk stops after 8 hops to avoid loops. Rejected: Treating a re-exported name as unresolved. It would fill the graph with false unknowns.",
+   "id": "demo-code-graph-lab-decisions#7",
+   "words": 48
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 8. Hard caps that the caller cannot raise, with a fixed set of stop reasons.",
+   "title": "8. Hard caps that the caller cannot raise, with a fixed set of stop reasons.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: The caller is an AI agent. It can ask for huge limits by mistake. Output size must stay bounded whatever it asks. Values above the hard limit are lowered and reported in limits.clamped. Rejected: Returning an error when a cap is too large. It wastes a turn. Having no cap at all was never an option.",
+   "id": "demo-code-graph-lab-decisions#8",
+   "words": 57
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 9. The node cap stops the walk at once.",
+   "title": "9. The node cap stops the walk at once.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: It is simple to test: the result never has more than max_nodes nodes, and node_cap means something was left out. Rejected: Finishing the current level. The output would be larger than the cap.",
+   "id": "demo-code-graph-lab-decisions#9",
+   "words": 34
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 10. depth_cap is reported only if the cut left new nodes out.",
+   "title": "10. depth_cap is reported only if the cut left new nodes out.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: If the nodes at the depth limit lead only to nodes already seen, no node is missing. Saying complete is then true. complete is about nodes. At the limit the walk still lists edges that join two nodes it already returned, so the edge list is the same for any depth that returns the same nodes. It cuts only edges to new nodes. Rejected: Always reporting depth_cap when the limit is reached. It would be a false alarm.",
+   "id": "demo-code-graph-lab-decisions#10",
+   "words": 79
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 11. Caller mistakes raise an error. They are not stop reasons.",
+   "title": "11. Caller mistakes raise an error. They are not stop reasons.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: An unknown name, a bad regex or a non-number is not the same as \"I ran out of room\". The CLI prints {\"error\": ...} and exits with code 2. Rejected: Adding extra stop reasons such as not_found. The five stop reasons stay about caps.",
+   "id": "demo-code-graph-lab-decisions#11",
+   "words": 45
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 12. Node ids are dotted names. A short unique tail is accepted.",
+   "title": "12. Node ids are dotted names. A short unique tail is accepted.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: Dotted names are easy to read and easy to type. A tail such as app.main saves typing when it is unique. If it is not unique, the error lists the choices. Rejected: Numeric ids. They are stable but unreadable.",
+   "id": "demo-code-graph-lab-decisions#12",
+   "words": 40
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 13. Sort everything before output.",
+   "title": "13. Sort everything before output.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: The same source must give the same graph, whatever order the files are read in. Files, edges and nodes are sorted by name. A test shuffles the file order and compares the output. Rejected: Relying on the order of the file system. It differs between Windows and Linux.",
+   "id": "demo-code-graph-lab-decisions#13",
+   "words": 49
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 14. path_trust is the weakest label on the path the walk found first.",
+   "title": "14. path_trust is the weakest label on the path the walk found first.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: One weak link makes the whole path weak. The walk is breadth first, so it reports the shortest path. A longer path with stronger labels may exist. Rejected: Searching for the strongest path. It costs more and the demo does not need it.",
+   "id": "demo-code-graph-lab-decisions#14",
+   "words": 44
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 15. Parameters hide names, but other assignments do not.",
+   "title": "15. Parameters hide names, but other assignments do not.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: A call to a parameter, such as cls(...), cannot be a module function, so it is unknown. Tracking every local assignment would need a real scope analysis. The cost: a call to a local variable, loop variable or with target that shares a name with a module-level def or import is matched to that def or import. It can be labelled proven when the real target is another object. The README lists this as a limit. Rejected: Full data-flow analysis. It is out of scope for a small demo.",
+   "id": "demo-code-graph-lab-decisions#15",
+   "words": 90
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 16. Standard library only.",
+   "title": "16. Standard library only.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: The demo must run on Windows and Linux with no install step. ast, argparse, unittest and json are enough. There is no requirements.txt because there is nothing to list. Rejected: Using a graph library or a parser library. Neither is needed at this size.",
+   "id": "demo-code-graph-lab-decisions#16",
+   "words": 45
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 17. Rebuild the graph on every command.",
+   "title": "17. Rebuild the graph on every command.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: It takes a fraction of a second for the sample packages. A cache would add stale-data bugs. Rejected: Saving the graph to disk and reloading it.",
+   "id": "demo-code-graph-lab-decisions#17",
+   "words": 27
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 18. Search uses regular expressions, with a length limit on the pattern.",
+   "title": "18. Search uses regular expressions, with a length limit on the pattern.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: Regular expressions are what an agent expects. The limit on the pattern length and on the number of hits keeps the work small. Rejected: Plain text search only. The regex form is more useful. A full guard against slow patterns is not built, and it is listed as a limit: a short pattern such as (a+)+$ can run for a very long time on one line. The --literal option escapes the text, so plain text can be searched with no such risk.",
+   "id": "demo-code-graph-lab-decisions#18",
+   "words": 83
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 19. Golden tests are paired with label tests that state the expected result.",
+   "title": "19. Golden tests are paired with label tests that state the expected result.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: A stored output file only proves the code did not change. The label tests state what the fixture should give, written from reading the fixture, so a wrong golden file would be caught. Rejected: Golden files alone.",
+   "id": "demo-code-graph-lab-decisions#19",
+   "words": 38
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 20. Add --literal to search. Do not try to time-limit regular expressions.",
+   "title": "20. Add --literal to search. Do not try to time-limit regular expressions.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: Python's re cannot be stopped from outside once it starts. A time limit would need a second process or a different engine. A literal mode removes the risk for plain text, and the README says that pattern mode has no time limit. Rejected: Rejecting nested quantifiers with a check on the pattern. The check would miss other slow patterns and would give a false feeling of safety.",
+   "id": "demo-code-graph-lab-decisions#20",
+   "words": 68
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 21. Walk the syntax tree with a stack, not with recursion.",
+   "title": "21. Walk the syntax tree with a stack, not with recursion.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: A long expression, such as 2000 terms added together, makes a recursive walk run out of call stack, and one such file would stop a build over a whole package. The stack version has no depth limit of its own. If the parser itself gives up on a file, the file is listed under skipped. Rejected: Catching the error around a recursive walk. It would leave half of a module in the graph.",
+   "id": "demo-code-graph-lab-decisions#21",
+   "words": 74
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 22. Split source lines the way the ast module counts them.",
+   "title": "22. Split source lines the way the ast module counts them.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: str.splitlines() also splits on form feed and a few other characters. The ast module does not. The two then disagree on line numbers, and get_source and search would serve the wrong lines with no error. Rejected: Keeping splitlines(). It is shorter but gives wrong output for real files, such as some standard library modules.",
+   "id": "demo-code-graph-lab-decisions#22",
+   "words": 55
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 23. A relative root is turned into a full path. A root that is not a valid package name is an error.",
+   "title": "23. A relative root is turned into a full path. A root that is not a valid package name is an error.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: --root . has no folder name of its own. Without this step the module names came out as empty or as ...pkg. Failing with a clear message is better than building a graph with names that do not match the documented ids. Rejected: Guessing a name for the folder. A guess would hide the problem.",
+   "id": "demo-code-graph-lab-decisions#23",
+   "words": 56
+  },
+  {
+   "source": "demo-code-graph-lab-decisions",
+   "label": "Demo code-graph-lab · decision log · 24. Read files as utf-8-sig.",
+   "title": "24. Read files as utf-8-sig.",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Why: Windows editors often add a byte order mark. With plain UTF-8 it stays in the text and the parser fails, so the whole module would be skipped. Rejected: Honouring coding comments for other encodings. It is more code and the demo targets UTF-8 sources. It is listed as a limit in the README.",
+   "id": "demo-code-graph-lab-decisions#24",
+   "words": 54
+  },
+  {
+   "source": "demo-code-graph-lab-data",
+   "label": "Demo code-graph-lab · data notes",
+   "title": "Data",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "This repository holds no downloaded data. The demo reads three kinds of source text.",
+   "id": "demo-code-graph-lab-data#0",
+   "words": 14
+  },
+  {
+   "source": "demo-code-graph-lab-data",
+   "label": "Demo code-graph-lab · data notes · 1. The standard library json package (real, public)",
+   "title": "1. The standard library json package (real, public)",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "What: the Python files of the json package that ship with your Python installation. The demo finds the folder through the running interpreter (json.__file__). It reads them at run time. No copy is stored in this repository. Upstream home of this package: https://github.com/python/cpython/tree/main/Lib/json. Documentation: https://docs.python.org/3/library/json.html. Licence: Python Software Foundation licence. See https://docs.python.org/3/license.html and the licence file that comes with your Python.",
+   "id": "demo-code-graph-lab-data#1",
+   "words": 61
+  },
+  {
+   "source": "demo-code-graph-lab-data",
+   "label": "Demo code-graph-lab · data notes · 1. The standard library json package (real, public)",
+   "title": "1. The standard library json package (real, public)",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Version: whatever interpreter runs the demo. My own runs used Python 3.15.2 and 3.11 on Windows. The graph can differ between Python versions because the library code changes. Not fetched from the network. The files come from the local installation, so I have not checked them against the upstream URL above.",
+   "id": "demo-code-graph-lab-data#2",
+   "words": 51
+  },
+  {
+   "source": "demo-code-graph-lab-data",
+   "label": "Demo code-graph-lab · data notes · 2. examples/minishop (synthetic)",
+   "title": "2. examples/minishop (synthetic)",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "A tiny shop pricing package that I wrote for this demo. It has no real data. Item names such as \"pen\" and \"book\" are made up. It is here so the graph has a few proven, inferred and unknown edges that are easy to read.",
+   "id": "demo-code-graph-lab-data#3",
+   "words": 45
+  },
+  {
+   "source": "demo-code-graph-lab-data",
+   "label": "Demo code-graph-lab · data notes · 3. tests/fixtures/tinypkg (synthetic)",
+   "title": "3. tests/fixtures/tinypkg (synthetic)",
+   "url": "https://github.com/shreyansh012/code-graph-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "A tiny package written for the golden tests. It is small on purpose, so every expected edge can be checked by reading about 40 lines. The expected output is in tests/golden/. The tests also build small packages as text in memory (long chains, wide fan-outs, many search hits) to check that the caps hold. That text is synthetic too.",
+   "id": "demo-code-graph-lab-data#4",
+   "words": 59
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README",
+   "title": "rag-eval-bench",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "A small bench that scores two search methods (BM25 and TF-IDF cosine) on a frozen question set, then fails the build if a score drops below a pass bar.",
+   "id": "demo-rag-eval-bench-readme#0",
+   "words": 29
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · What this demo shows",
+   "title": "What this demo shows",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "Two search methods, written from scratch with only the Python standard library, are scored with recall@k, MRR and a \"must-mention\" hit rate on 16 frozen questions over 14 short synthetic documents. A runner prints a table and exits with a non-zero code when a pass bar is missed, so a CI job can block a bad change. The question set is locked by a checksum, so you cannot quietly make the questions easier.",
+   "id": "demo-rag-eval-bench-readme#1",
+   "words": 73
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · What this demo shows",
+   "title": "What this demo shows",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "Extra guards cover made-up citations (an answer that cites a document id that is not in the corpus fails the run) and noisy results (each method runs several times with a seeded tie-breaker, and must pass in most runs).",
+   "id": "demo-rag-eval-bench-readme#2",
+   "words": 39
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · How to run",
+   "title": "How to run",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "You need Python 3.11 or newer. There is nothing to install. The bench uses no packages, no network and no API key. On Linux or macOS, check the exit code with echo $?. In PowerShell, use $LASTEXITCODE. Expected output of the second command: Exit codes: 0 all bars met, 1 a bar was missed, 2 the data or config is bad (for example, the frozen files changed).",
+   "id": "demo-rag-eval-bench-readme#3",
+   "words": 67
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · How to run > See the gate fail",
+   "title": "See the gate fail",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "This config asks for a perfect score. The run prints the misses and exits with code 1.",
+   "id": "demo-rag-eval-bench-readme#4",
+   "words": 17
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · How to run > Change the question set on purpose",
+   "title": "Change the question set on purpose",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "Edit data/questions.json, then record the new checksum and commit both files together: If you edit the file and skip this step, the run stops with exit code 2 before any scoring.",
+   "id": "demo-rag-eval-bench-readme#5",
+   "words": 31
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · How it works",
+   "title": "How it works",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "BM25, TF-IDF cosine, and a coarse word-overlap method; rag_eval_bench/retrievers.py. recall@k, MRR, must-mention check; rag_eval_bench/metrics.py. Corpus loading and the checksum freeze; rag_eval_bench/data.py. Runs, pass bars, majority rule, fake-citation check; rag_eval_bench/gate.py. Command line; rag_eval_bench/cli.py. Pass bars and run settings; data/config.json. The \"answer\" in this bench is simple. It is the text of the first three retrieved documents, citing their ids. There is no language model. The bench checks two things about it: do the must-mention terms appear, and does every cited id exist in the corpus.",
+   "id": "demo-rag-eval-bench-readme#6",
+   "words": 84
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · How it works",
+   "title": "How it works",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "Tests include planted regressions. One retriever returns its ranking upside down. Another puts an id that does not exist at rank 1. The tests prove the gate fails for both.",
+   "id": "demo-rag-eval-bench-readme#7",
+   "words": 30
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · The majority-of-runs rule",
+   "title": "The majority-of-runs rule",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "Each method runs 5 times. Between runs, only the random tie-breaker changes (it orders documents that have equal scores). A run passes when it meets every bar. A method passes when more than half of its runs pass. In the table above, the coarse overlap method passes in 3 of 5 runs, so it passes the gate even though two runs missed the recall bar. Its bar was set to show this rule, which is explained in DECISIONS.md. One rule has no vote: any made-up citation in any run fails the method.",
+   "id": "demo-rag-eval-bench-readme#8",
+   "words": 92
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · What this does NOT prove",
+   "title": "What this does NOT prove",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "The corpus is tiny: 14 short synthetic documents. The scores say nothing about real systems, real documents or real users. The questions are easy. Both methods score above 0.9, so the numbers cannot rank one method above the other in any useful way. 16 questions is too few for a small score gap to mean anything. The pass bars were chosen after looking at the scores. They guard against a drop from this baseline. They do not say a score is \"good\".",
+   "id": "demo-rag-eval-bench-readme#9",
+   "words": 82
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · What this does NOT prove",
+   "title": "What this does NOT prove",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "Word-matching methods like these cannot handle meaning. A question that shares no words with its document will miss. There is no stemming, so \"springs\" will not match \"spring\", and spelling variants such as \"tyre\" and \"tire\" do not match. The pass bars in data/config.json are not frozen. Only the questions and the corpus are. A change to the bars needs a code review to be caught.",
+   "id": "demo-rag-eval-bench-readme#10",
+   "words": 66
+  },
+  {
+   "source": "demo-rag-eval-bench-readme",
+   "label": "Demo rag-eval-bench · README · What this does NOT prove",
+   "title": "What this does NOT prove",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "kind": "demo",
+   "text": "The fake-citation check only catches ids that are not in the corpus. It does not check that a citation is the right one. The must-mention check is plain text matching. It does not judge whether an answer is correct. No language model is used, so nothing here measures answer writing. AI-assisted, with tests and review gates.",
+   "id": "demo-rag-eval-bench-readme#11",
+   "words": 56
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log",
+   "title": "Decision log",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Each entry has the decision, the reason, and the option I did not take.",
+   "id": "demo-rag-eval-bench-decisions#0",
+   "words": 14
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 1. Standard library only",
+   "title": "1. Standard library only",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: No third-party packages. BM25, TF-IDF and the tests use only the standard library. Why: The code runs anywhere Python 3.11 runs, with nothing to install. A reader can see every line of the scoring. Rejected: Using a search library for BM25. It would hide the formulas, which are the point of the demo.",
+   "id": "demo-rag-eval-bench-decisions#1",
+   "words": 54
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 2. Synthetic corpus",
+   "title": "2. Synthetic corpus",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: I wrote 14 short documents myself and labelled them synthetic. Why: There is no licence question, no download, and the data is small enough to read in a few minutes. Rejected: Public-domain book text. It needs a source and licence record, and bigger text would not make the demo clearer.",
+   "id": "demo-rag-eval-bench-decisions#2",
+   "words": 51
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 3. Freeze the questions with a checksum, and the corpus too",
+   "title": "3. Freeze the questions with a checksum, and the corpus too",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: questions.sha256 stores a digest of questions.json and corpus.json. A mismatch stops the run with exit code 2. Why: The easiest way to pass a gate is to change the test. A frozen file makes that a visible, deliberate act that needs a second step (freeze) and shows up in a code review. The corpus is frozen too, because changing a document moves the scores in the same way. Rejected: Freezing only the questions. Rejected because a corpus edit can hide a regression just as well.",
+   "id": "demo-rag-eval-bench-decisions#3",
+   "words": 86
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 4. Line endings are normalised before hashing",
+   "title": "4. Line endings are normalised before hashing",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: \\r\\n becomes \\n before the digest is computed. Why: Git on Windows can rewrite line endings on checkout. Without this, the same data would pass on Linux and fail on Windows. Rejected: Hashing raw bytes. Rejected because it makes CI fail for a reason that has nothing to do with the data.",
+   "id": "demo-rag-eval-bench-decisions#4",
+   "words": 53
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 5. The \"answer\" is the retrieved text",
+   "title": "5. The \"answer\" is the retrieved text",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: An answer is the text of the first 3 retrieved documents plus the list of ids it cites. There is no language model. Why: The demo is about retrieval and gating, and it must run with no API key, no GPU and no cost. The two checks (must-mention terms, citations exist) work the same on any answer text. Rejected: A stub that writes a fluent answer. It would add code but no new test of the gate.",
+   "id": "demo-rag-eval-bench-decisions#5",
+   "words": 78
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 6. Fake-citation check is a hard rule",
+   "title": "6. Fake-citation check is a hard rule",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: An answer that cites an id not in the corpus fails the method. Any such citation in any run fails it, even if most runs pass. Why: A made-up source is a different kind of fault from a low score. It should not be averaged away by a majority vote. The planted-regression test shows a single bad citation in 1 of 80 answers still fails the gate.",
+   "id": "demo-rag-eval-bench-decisions#6",
+   "words": 68
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 6. Fake-citation check is a hard rule",
+   "title": "6. Fake-citation check is a hard rule",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Rejected: Treating fake citations as one more bar with a threshold. Rejected because \"no more than 2 percent fake sources\" is not a rule I would defend.",
+   "id": "demo-rag-eval-bench-decisions#7",
+   "words": 27
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 7. Majority of runs, with a seeded tie-breaker",
+   "title": "7. Majority of runs, with a seeded tie-breaker",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: Each retriever runs 5 times. The only thing that changes between runs is a random tie-breaker, seeded from config seed * 1000 + the run number. A retriever passes when more than half of its runs pass. Why: Equal scores have no natural order, so results can wobble. A fixed seed makes the wobble repeatable (the same command prints the same table), while the majority rule stops one unlucky ordering from failing the build.",
+   "id": "demo-rag-eval-bench-decisions#8",
+   "words": 75
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 7. Majority of runs, with a seeded tie-breaker",
+   "title": "7. Majority of runs, with a seeded tie-breaker",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Rejected: Requiring every run to pass. Rejected because it fails on ordering noise. Also rejected: an unseeded tie-breaker, because CI would give different answers on different days.",
+   "id": "demo-rag-eval-bench-decisions#9",
+   "words": 27
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 8. A coarse third method, with a bar chosen to show the rule",
+   "title": "8. A coarse third method, with a bar chosen to show the rule",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: I added overlap, a method that scores a document by how many query words it contains. It has many ties. Its recall bar (0.95) sits between its worst run (0.938) and its best (0.969), so the shipped config shows 3 of 5 runs passing. Why: BM25 and TF-IDF almost never tie on this corpus, so they give the same result in every run and cannot show the majority rule. The third method can.",
+   "id": "demo-rag-eval-bench-decisions#10",
+   "words": 74
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 8. A coarse third method, with a bar chosen to show the rule",
+   "title": "8. A coarse third method, with a bar chosen to show the rule",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Honest note: I picked that bar after seeing the scores, on purpose, to make the rule visible. A different seed gives different run counts. A test checks only that the count is above half and below all, not the exact number. Rejected: Adding random noise to BM25 scores to fake instability. That would be a made-up problem.",
+   "id": "demo-rag-eval-bench-decisions#11",
+   "words": 57
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 9. Pass bars are minimums set just under the baseline",
+   "title": "9. Pass bars are minimums set just under the baseline",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: Bars live in data/config.json, one set per retriever. BM25 and TF-IDF need at least 0.90 recall@3, 0.90 MRR and 0.85 must-mention hit rate. Why: A bar that sits close under today's score catches a real drop. A bar far under it would let a large drop through. Rejected: One shared bar for every retriever. Rejected because a coarse method and a weighted one do not have the same baseline.",
+   "id": "demo-rag-eval-bench-decisions#12",
+   "words": 70
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 10. Metric definitions",
+   "title": "10. Metric definitions",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: recall@k is the share of expected documents found in the first k results (k = 3). MRR is 1 divided by the rank of the first expected document in the first 10 results. The must-mention hit rate is the share of questions where every term appears in the answer text, ignoring case. Why: These are the common definitions, and they are easy to check by hand. The unit tests do exactly that.",
+   "id": "demo-rag-eval-bench-decisions#13",
+   "words": 73
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 10. Metric definitions",
+   "title": "10. Metric definitions",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Rejected: A partial-credit must-mention score (share of terms found). Rejected because one missing term usually means the answer is wrong.",
+   "id": "demo-rag-eval-bench-decisions#14",
+   "words": 20
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 11. Three exit codes",
+   "title": "11. Three exit codes",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: 0 pass, 1 a bar failed, 2 bad data or config. Why: CI can tell \"the quality dropped\" from \"the setup is broken\". Both stop the build. Rejected: Exit 1 for everything. Rejected because it hides which kind of failure happened.",
+   "id": "demo-rag-eval-bench-decisions#15",
+   "words": 42
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 12. Planted regressions in the tests",
+   "title": "12. Planted regressions in the tests",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: Tests use a retriever that returns its ranking upside down, a retriever that puts an unknown id first, and one that fails only in chosen runs. The gate must fail (or, for the flaky one, follow the majority rule) for each. Why: A gate that has never been seen to fail proves little. These tests are the evidence that it can fail. Rejected: Only testing that the good path passes.",
+   "id": "demo-rag-eval-bench-decisions#16",
+   "words": 71
+  },
+  {
+   "source": "demo-rag-eval-bench-decisions",
+   "label": "Demo rag-eval-bench · decision log · 13. No stemming, a short stopword list",
+   "title": "13. No stemming, a short stopword list",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: Tokens are lowercase words with a small stopword list. No stemming. Why: It keeps the text step short and readable. The cost is that \"tyre\" will not match \"tire\" and \"springs\" will not match \"spring\". The README lists this as a limit. Rejected: Adding a stemmer. It would take more code than the retrievers themselves.",
+   "id": "demo-rag-eval-bench-decisions#17",
+   "words": 56
+  },
+  {
+   "source": "demo-rag-eval-bench-data",
+   "label": "Demo rag-eval-bench · data notes",
+   "title": "Data",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "All data in this repository is synthetic. I wrote it for this demo. None of it comes from a real source, so there is no source URL and no outside licence to record. data/corpus.json; 14 short invented how-to documents (baking, bikes, tides, knitting and similar). Each has an id (d01 to d14), a title and a few sentences. data/questions.json; 16 invented questions. Each lists the expected document ids and the terms an answer must mention. data/questions.sha256; SHA-256 checksums of the two files above. See below.",
+   "id": "demo-rag-eval-bench-data#0",
+   "words": 85
+  },
+  {
+   "source": "demo-rag-eval-bench-data",
+   "label": "Demo rag-eval-bench · data notes",
+   "title": "Data",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "data/config.json; Run settings and pass bars. data/config_strict.json; The same settings with every bar at 1.0. It exists so you can watch the gate fail.",
+   "id": "demo-rag-eval-bench-data#1",
+   "words": 24
+  },
+  {
+   "source": "demo-rag-eval-bench-data",
+   "label": "Demo rag-eval-bench · data notes · Do not use the documents as advice",
+   "title": "Do not use the documents as advice",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "The documents are plain sketches, not checked guidance. Do not rely on them for baking, bike repair, hiking or anything else.",
+   "id": "demo-rag-eval-bench-data#2",
+   "words": 21
+  },
+  {
+   "source": "demo-rag-eval-bench-data",
+   "label": "Demo rag-eval-bench · data notes · Licence of the data",
+   "title": "Licence of the data",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "The synthetic data is released under the same MIT licence as the code (see LICENSE).",
+   "id": "demo-rag-eval-bench-data#3",
+   "words": 15
+  },
+  {
+   "source": "demo-rag-eval-bench-data",
+   "label": "Demo rag-eval-bench · data notes · The checksum file",
+   "title": "The checksum file",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "questions.sha256 holds one line per frozen file: the SHA-256 digest, two spaces, then the file name. Before scoring, the runner recomputes each digest. Windows line endings are turned into Unix ones first, so a Windows checkout and a Linux checkout give the same digest. If a digest differs, the run stops with exit code 2. To change the data on purpose, edit the file and run python -m rag_eval_bench freeze.",
+   "id": "demo-rag-eval-bench-data#4",
+   "words": 70
+  },
+  {
+   "source": "demo-rag-eval-bench-data",
+   "label": "Demo rag-eval-bench · data notes · Why the questions are easy",
+   "title": "Why the questions are easy",
+   "url": "https://github.com/shreyansh012/rag-eval-bench/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "The questions were written by the same person who wrote the documents, so they share many words with their target documents. That makes the scores high. See \"What this does NOT prove\" in README.md.",
+   "id": "demo-rag-eval-bench-data#5",
+   "words": 34
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README",
+   "title": "vertex-gate",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "A model deploy gate that fails closed. A new model version goes live only if its score beats the live version by a set margin. If the score of a later version is missing, NaN or malformed, or the gate cannot run, the answer is \"block\". The very first version deploys with no comparison (see DECISIONS.md, entry 4).",
+   "id": "demo-vertex-gate-readme#0",
+   "words": 58
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README · What this demo shows",
+   "title": "What this demo shows",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "It shows a small registry file, a gate that decides deploy or block, and an audit log that records every decision before anything changes. The core is plain Python and runs offline with no account. It also includes a Kubeflow Pipelines definition (preprocess, train, evaluate, gate, deploy) that is NOT RUN in this repo, because it needs a Google Cloud project.",
+   "id": "demo-vertex-gate-readme#1",
+   "words": 61
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README · How to run it",
+   "title": "How to run it",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "You need Python 3.11 or newer. Nothing else to install. The demo writes demo_out/registry.json and demo_out/audit.jsonl. It refuses to run if either file already exists in its output folder. Add --force to overwrite them: python -m vertex_gate demo --dir demo_out --force. The self-test plants bad scores (NaN, infinity, text, true/false, none, a list) and exits with code 0 only if the gate rejected every one. To gate your own versions:",
+   "id": "demo-vertex-gate-readme#2",
+   "words": 70
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README · How to run it",
+   "title": "How to run it",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "gate exits 0 if the version was deployed and 1 if it was blocked. Use --higher-is-better for scores where bigger is better. register creates the registry file only if it does not exist. If the file exists but is damaged, it prints an error, exits with code 2 and leaves the file alone.",
+   "id": "demo-vertex-gate-readme#3",
+   "words": 53
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README · The rules",
+   "title": "The rules",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "The first version always deploys (nothing is live to compare with). Later versions must beat the live one by more than the margin. A tie is a block. Missing, NaN, infinite or non-number scores are a block, except for the first version (rule 1). If the gate cannot run (bad config, broken registry, cannot write the log), that is a block. The audit line is written before the registry changes. Reasons for each choice are in DECISIONS.md. Data sources are in DATA.md.",
+   "id": "demo-vertex-gate-readme#4",
+   "words": 82
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README · The pipeline file",
+   "title": "The pipeline file",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "pipeline/kfp_pipeline.py wires the five stages for a linear regression on the public BigQuery table bigquery-public-data.samples.natality. It is a sketch. It has not been compiled or run here. Its has_current and current_rmse inputs have no defaults: leave them out and the run fails instead of deploying. kfp is an optional import, so the tests do not need it. To try it yourself you would run pip install kfp and use your own Google Cloud project.",
+   "id": "demo-vertex-gate-readme#5",
+   "words": 74
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "It does not prove any model is good. The models here are toy numbers on. made-up data. Treat the scores as labels, not results. It does not prove the Kubeflow pipeline works. Nobody ran it here. It does not prove the gate is safe against a person who edits the registry. or the log by hand. Both are plain files with no signing and no access control. A margin on one metric is a thin check. It does not look at fairness,.",
+   "id": "demo-vertex-gate-readme#6",
+   "words": 82
+  },
+  {
+   "source": "demo-vertex-gate-readme",
+   "label": "Demo vertex-gate · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "kind": "demo",
+   "text": "drift, latency or cost, and it does not use confidence intervals. The \"deploy\" here only changes a field in a JSON file. It does not serve a model. It has no file locking. Two gates running at once on one registry can overwrite each other. The registry is replaced by rename without an fsync of the temp file, so a power cut may lose or empty it. If the first version has a bad score, later versions stay blocked until. someone repairs the registry (see DECISIONS.md, entry 4).",
+   "id": "demo-vertex-gate-readme#7",
+   "words": 88
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log",
+   "title": "Decision log",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Each entry: the decision, why, and the option I turned down.",
+   "id": "demo-vertex-gate-decisions#0",
+   "words": 11
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 1. Fail closed",
+   "title": "1. Fail closed",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: if anything is missing, odd or broken, the gate says \"block\". This covers a missing metric, NaN, infinity, text, a true/false value, a bad config, a corrupt registry file and any unexpected error. Why: a wrong block costs a re-run. A wrong deploy puts a bad model in use. Rejected: \"allow if unsure\". It is quicker to build but it hides bugs.",
+   "id": "demo-vertex-gate-decisions#1",
+   "words": 63
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 2. A tie is a block",
+   "title": "2. A tie is a block",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: the candidate must beat the deployed version by MORE than the. margin. Equal scores, and a gain exactly equal to the margin, are blocked. Why: a deploy has a cost and a risk. No measured gain means no reason to. pay it. Rejected: \"at least as good\". It would redeploy the same model again and again.",
+   "id": "demo-vertex-gate-decisions#2",
+   "words": 57
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 3. Audit line first, deploy second",
+   "title": "3. Audit line first, deploy second",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: the decision is written and flushed to disk before the registry. changes. If the write fails, the answer is \"block\" and nothing deploys. Why: a deploy with no record is worse than no deploy. Rejected: deploy first, then log. A crash in between leaves a silent deploy.",
+   "id": "demo-vertex-gate-decisions#3",
+   "words": 48
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 4. The first version always deploys",
+   "title": "4. The first version always deploys",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: when nothing is deployed, the first version deploys, as the. brief for this demo says. If its metric is bad, the audit line carries a warning. Why: there is nothing to compare against. Rejected: demand a valid metric even for the first version. It is safer,. but it breaks the stated rule. Cost of my choice: a first version with a bad metric blocks every later version (the deployed metric is unusable) until someone fixes the registry by hand.",
+   "id": "demo-vertex-gate-decisions#4",
+   "words": 80
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 5. Plain JSON file for the registry, JSON lines for the audit log",
+   "title": "5. Plain JSON file for the registry, JSON lines for the audit log",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: both are text files. The registry is saved by writing a temp file. and renaming it. The audit log only ever appends. Why: no server, no account, easy to read, works on Windows and Linux. Rejected: SQLite. It is fine, but a text file shows the idea with less code. and can be read in any editor.",
+   "id": "demo-vertex-gate-decisions#5",
+   "words": 58
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 6. Reason codes instead of free text",
+   "title": "6. Reason codes instead of free text",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: every decision has a short code such as NO_IMPROVEMENT or. METRIC_INVALID, plus a detail sentence. Why: tests and log readers can match on the code. Rejected: free text only. It is hard to test and to search.",
+   "id": "demo-vertex-gate-decisions#6",
+   "words": 38
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 7. Booleans are not numbers",
+   "title": "7. Booleans are not numbers",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: True and False are rejected as metrics. Why: in Python True == 1, so a stray flag could pass as a score of 1. Rejected: accept any int or float as it is.",
+   "id": "demo-vertex-gate-decisions#7",
+   "words": 34
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 8a. Safety rules for the command line",
+   "title": "8a. Safety rules for the command line",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: register starts a new registry only when the file does not. exist. A damaged file is an error (exit 2) and is never overwritten. demo refuses to touch an existing registry.json or audit.jsonl unless --force is given. Why: a quiet reset of a damaged registry would clear the \"deployed\" field. and let the next version deploy as a first version. A demo must not delete a real audit log. Rejected: treat any read error as \"new registry\". It hides damage.",
+   "id": "demo-vertex-gate-decisions#8",
+   "words": 81
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 8. kfp is optional, and the pipeline file is not run",
+   "title": "8. kfp is optional, and the pipeline file is not run",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: pipeline/kfp_pipeline.py imports kfp inside a try. The tests. never need it. The file is marked NOT RUN in its header and in the README. Why: running it needs a Google Cloud project and billing. I will not claim. a result I did not get. Rejected: add kfp as a hard requirement. It is a large install that the. gate itself does not need.",
+   "id": "demo-vertex-gate-decisions#9",
+   "words": 64
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 9. A small copy of the rule inside the pipeline file",
+   "title": "9. A small copy of the rule inside the pipeline file",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: gate_decision() in the pipeline file repeats the rule in. plain Python. A test runs both on 100 input combinations and checks they agree. Why: a pipeline step runs in its own container and cannot import this repo. Rejected: one shared module. It would need a package build and a registry. to host it, which is out of scope for a demo.",
+   "id": "demo-vertex-gate-decisions#10",
+   "words": 62
+  },
+  {
+   "source": "demo-vertex-gate-decisions",
+   "label": "Demo vertex-gate · decision log · 10. Toy models on made-up data for the demo",
+   "title": "10. Toy models on made-up data for the demo",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: the demo compares a \"predict the average\" model with a straight. line fit, on random data from a fixed seed. One version is a copy of the other (to show a tie). Why: it runs offline in under a second and the outcome is the same on every. run. Rejected: download the public table. It needs an account and the network,. and the demo is about the gate, not the model.",
+   "id": "demo-vertex-gate-decisions#11",
+   "words": 72
+  },
+  {
+   "source": "demo-vertex-gate-data",
+   "label": "Demo vertex-gate · data notes · What the demo and the tests use",
+   "title": "What the demo and the tests use",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Synthetic data only. vertex_gate/toy.py makes points with a seeded random generator (y = 2x + 1 plus noise). Nothing is downloaded. The scores that come out of it are toy numbers.",
+   "id": "demo-vertex-gate-data#0",
+   "words": 31
+  },
+  {
+   "source": "demo-vertex-gate-data",
+   "label": "Demo vertex-gate · data notes · What the pipeline file points at (not run here)",
+   "title": "What the pipeline file points at (not run here)",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "pipeline/kfp_pipeline.py reads one public BigQuery table: Table: bigquery-public-data.samples.natality. Page that lists it: https://docs.cloud.google.com/bigquery/docs/sample-tables. (the older cloud.google.com address redirects there) Google publishes the table as a BigQuery public dataset. The page describes. it as all US births registered, 1969 to 2008. Licence of the page text: the page footer names the Creative Commons. Attribution 4.0 licence. That covers the words on the page, not the rows. The licence of the rows themselves is not stated in this repo. Check the. dataset entry in the BigQuery console.",
+   "id": "demo-vertex-gate-data#1",
+   "words": 85
+  },
+  {
+   "source": "demo-vertex-gate-data",
+   "label": "Demo vertex-gate · data notes · What the pipeline file points at (not run here)",
+   "title": "What the pipeline file points at (not run here)",
+   "url": "https://github.com/shreyansh012/vertex-gate/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "No rows from this table are stored in this repo. The pipeline has never been run here, so no data was fetched. The column names in its query (mother_age, gestation_weeks, plurality, weight_pounds) were not checked against the live table from this repo. Check them in the console before you run it.",
+   "id": "demo-vertex-gate-data#2",
+   "words": 51
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README",
+   "title": "museum-search-lab",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "\"Less of this\" search over public museum records.",
+   "id": "demo-museum-search-lab-readme#0",
+   "words": 8
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What this demo shows",
+   "title": "What this demo shows",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "It builds its own word vectors from 315 public-domain object records (title, type, culture, medium, tags, department) using TF-IDF and a truncated SVD, written with the Python standard library only. You type what you want and, optionally, what you want less of, and the search pushes records that match the second phrase down the list. A small experiment compares two ways to apply the \"less of this\" term, and a static web page runs the same search in the browser with plain JavaScript.",
+   "id": "demo-museum-search-lab-readme#1",
+   "words": 83
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What this demo shows",
+   "title": "What this demo shows",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "Subtracting vectors in an embedding space is a known technique, and prior art exists. Examples are the \"king - man + woman\" word-vector analogies, negative feedback in Rocchio-style relevance feedback, and TF-IDF with SVD, which is classic latent semantic analysis. This repo makes no claim of novelty. It is a small, readable, tested version for learning and demonstration. AI-assisted, with tests and review gates.",
+   "id": "demo-museum-search-lab-readme#2",
+   "words": 64
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · How to run it",
+   "title": "How to run it",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "You need Python 3.11 or newer. No packages to install, no network, no account, no key. On Linux or macOS, type python3 where these commands say python. Run the tests: Search from the command line. --not is the \"less of this\" phrase: Methods: score (default), vector, vector-raw. They are explained below. Run the experiment and save the report: Open the web page. Browsers block file loading from a plain file, so start a small local server in the repo folder, then open the address:",
+   "id": "demo-museum-search-lab-readme#3",
+   "words": 84
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · How to run it",
+   "title": "How to run it",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "Open http://localhost:8000/web/ in a browser. If you change the data or the model rules, rebuild the model file the page uses: To fetch a fresh sample (needs network, and may return different records than the ones in the repo):",
+   "id": "demo-museum-search-lab-readme#4",
+   "words": 39
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · How the search works",
+   "title": "How the search works",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "Each record becomes one text: title, type, culture, medium, tags and department. Words are lower-cased, accents are dropped, simple plurals are cut, and very common words are removed. Each text becomes a TF-IDF row. Rare words weigh more. A truncated SVD (block power iteration, 32 dimensions, fixed random seed) squeezes the 235-word space into 32 numbers per text. Your query and your \"less of this\" phrase go through the same steps.",
+   "id": "demo-museum-search-lab-readme#5",
+   "words": 71
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · How the search works",
+   "title": "How the search works",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "Three ways to score a record d, with query vector q, negative vector n and weight w: score; cos(d, q) - w * cos(d, n). vector; cos(d, q' - w * n'), where q' and n' are q and n scaled to length 1. vector-raw; cos(d, q - w * n), using the vectors as the model gives them.",
+   "id": "demo-museum-search-lab-readme#6",
+   "words": 59
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What the experiment found",
+   "title": "What the experiment found",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "Full tables are in EXPERIMENT.md. These numbers come from the run in this repo: 315 records, 8 query pairs, 4 weights (32 runs).",
+   "id": "demo-museum-search-lab-readme#7",
+   "words": 23
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What the experiment found",
+   "title": "What the experiment found",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "score and vector gave the same order in all 32 runs. This is not luck. When q' and n' have length 1, cos(d, q' - w*n') equals cos(d, q') - w*cos(d, n') divided by one number that is the same for every record. So the two methods differ in the size of the scores, not in the ranking. At w = 2 the scores go below zero in both.",
+   "id": "demo-museum-search-lab-readme#8",
+   "words": 69
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What the experiment found",
+   "title": "What the experiment found",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "vector-raw gave a different set of first 10 results in 24 of the 32 runs (lowest overlap with score: 5 of 10). The reason is that it equals score with a changed weight, w * |n| / |q|. Different word pairs give different length ratios, so the same w pushes harder for some pairs than for others. The experiment checks this equivalence in all 32 runs.",
+   "id": "demo-museum-search-lab-readme#9",
+   "words": 66
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What the experiment found",
+   "title": "What the experiment found",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "The negative phrase does push records out of the way. For \"silk, less of dress\" at w = 0.5, 9 of the first 10 plain results contain the word \"dress\". With the negative, none do. The records that replace them are less on-topic, which is the price of the push. An empty, blank or unknown-word negative gives exactly the plain scores. A negative equal to the query at w = 1 gives all-zero scores, not an error.",
+   "id": "demo-museum-search-lab-readme#10",
+   "words": 77
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "It does not show that this search is better than plain keyword search. No person judged the results. 315 records and 8 hand-picked pairs is a small test. The findings above describe this data, not museum data in general. The vocabulary has only 235 words, because words that occur in a single record are dropped. A word that is not in it is ignored. The CLI and the web page say when that happens.",
+   "id": "demo-museum-search-lab-readme#11",
+   "words": 74
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "The SVD is a plain method run for a fixed number of steps. It is not checked against a reference library, and it is slow for large data. The records are the museum's own metadata. Sparse or uneven metadata (only 108 of the 315 records have tags) limits what any text search can find.",
+   "id": "demo-museum-search-lab-readme#12",
+   "words": 54
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · What it does NOT prove",
+   "title": "What it does NOT prove",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "The determinism test compares two builds in one run. It cannot catch tiny differences in math libraries between machines. Exported numbers are rounded to 6 decimals, and the browser-versus-Python test allows for tiny differences. The records come from one museum and one point in time. See DATA.md.",
+   "id": "demo-museum-search-lab-readme#13",
+   "words": 47
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · Files",
+   "title": "Files",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "museum_search/ : the code (vectors, search, command line, experiment, fetch script). web/ : the static page (index.html, search.js) and the model file it loads (model.json). data/sample.json : the record sample. DATA.md says where it came from. tests/ : unit tests (standard library unittest). One test compares the browser code with the Python code, and is skipped if the node command is not installed. DECISIONS.md : why things are built this way, and what was rejected. EXPERIMENT.md : the generated experiment report.",
+   "id": "demo-museum-search-lab-readme#14",
+   "words": 81
+  },
+  {
+   "source": "demo-museum-search-lab-readme",
+   "label": "Demo museum-search-lab · README · Licence",
+   "title": "Licence",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "kind": "demo",
+   "text": "Code: MIT, see LICENSE. Data: CC0 from the museum, see DATA.md.",
+   "id": "demo-museum-search-lab-readme#15",
+   "words": 11
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log",
+   "title": "Decision log",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Each entry: the decision, why, and the alternative that was rejected.",
+   "id": "demo-museum-search-lab-decisions#0",
+   "words": 11
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 1. Standard library only, no numpy",
+   "title": "1. Standard library only, no numpy",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: write TF-IDF, the SVD and the search with plain Python lists and dicts. Why: the demo runs anywhere Python 3.11 runs, with nothing to install. With 315 records and a few hundred words, the speed is fine (the model builds in a couple of seconds). Rejected: numpy or scikit-learn. Faster for large data, but it hides the steps this demo wants to show, and adds an install step.",
+   "id": "demo-museum-search-lab-decisions#1",
+   "words": 69
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 2. Block power iteration for the truncated SVD",
+   "title": "2. Block power iteration for the truncated SVD",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: find the 32 main directions by repeating \"multiply by X, multiply by X-transpose, make the columns orthogonal\", with a fixed random seed and 30 steps. Why: it is short, it needs only sparse multiplications, and it is repeatable. We only need the space those directions span, because any rotation inside that space keeps all dot products and cosines. Rejected: a full eigen-decomposition of a dense matrix (slow in pure Python, more code), and a Lanczos method (more code for no gain at this size).",
+   "id": "demo-museum-search-lab-decisions#2",
+   "words": 85
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 3. Documents are embedded by projection, not by stored SVD factors",
+   "title": "3. Documents are embedded by projection, not by stored SVD factors",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: a document vector is its TF-IDF row multiplied by the 32 learned directions. A query goes through the same steps. Why: query and document share one code path, so there is no special \"fold-in\" step. The browser can rebuild the document vectors itself from the sample file plus one small model file. Rejected: shipping precomputed document vectors to the browser. That would duplicate the data and let it drift from the records.",
+   "id": "demo-museum-search-lab-decisions#3",
+   "words": 73
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 4. Compare two ways to use the negative term, and add a third",
+   "title": "4. Compare two ways to use the negative term, and add a third",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: score (subtract cosines), vector (subtract unit-length vectors) and vector-raw (subtract vectors as the model gives them). Why: the brief asked for the first two. Doing the algebra showed that score and vector always rank alike, so the experiment says that plainly and checks it with numbers. vector-raw is where a real difference can appear, so it is included to show what that difference is.",
+   "id": "demo-museum-search-lab-decisions#4",
+   "words": 65
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 4. Compare two ways to use the negative term, and add a third",
+   "title": "4. Compare two ways to use the negative term, and add a third",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Rejected: reporting vector as a separate technique with a made-up difference. The honest result is that the two share an order.",
+   "id": "demo-museum-search-lab-decisions#5",
+   "words": 21
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 5. The experiment prints what it finds, and nothing else",
+   "title": "5. The experiment prints what it finds, and nothing else",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: the report is generated by code, with no timings and no random choices, and the README quotes numbers from the same run. Why: so a reader can run it and get the same numbers. Rejected: writing result numbers by hand into the README without a command that produces them.",
+   "id": "demo-museum-search-lab-decisions#6",
+   "words": 50
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 6. An empty negative means \"no negative\"",
+   "title": "6. An empty negative means \"no negative\"",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: a negative that is empty, blank, or has no word in the vocabulary changes nothing. All three methods then return the plain scores. Why: a user who clears the box expects the plain search. It also avoids dividing by a zero-length vector. Rejected: raising an error for an empty negative, and treating an unknown negative word as a mismatch.",
+   "id": "demo-museum-search-lab-decisions#7",
+   "words": 60
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 7. A query with no known word returns an empty list",
+   "title": "7. A query with no known word returns an empty list",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: return no results, and say which words were ignored (CLI and web page). Why: scoring against a zero vector would give every record the same score and a meaningless order. Rejected: falling back to a random or alphabetical list.",
+   "id": "demo-museum-search-lab-decisions#8",
+   "words": 40
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 8. Ties break by object ID",
+   "title": "8. Ties break by object ID",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: sort by score, then by ID. Why: several records have the same text, so they have the same score. A fixed rule keeps the output the same on every run and in the browser. Rejected: relying on the sort being stable, which would depend on file order.",
+   "id": "demo-museum-search-lab-decisions#9",
+   "words": 48
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 9. Small word rules, repeated in JavaScript",
+   "title": "9. Small word rules, repeated in JavaScript",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: lower-case, drop accents, cut one trailing \"s\" (not \"ss\"), drop a short list of common words, keep words of two or more letters. Written twice: vectors.py and web/search.js. Why: simple rules are easy to copy exactly. A test runs both and compares the results. Rejected: a real stemmer (more code to copy exactly into JavaScript), and sending the query to a Python server (the page would no longer be static).",
+   "id": "demo-museum-search-lab-decisions#10",
+   "words": 71
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 10. Words that appear in only one record are dropped (min_df = 2)",
+   "title": "10. Words that appear in only one record are dropped (min_df = 2)",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: the vocabulary keeps words that appear in at least two records. Why: a word seen once cannot link two records, so it adds a dimension without helping the search. It also keeps the model file small (about 75 KB). Rejected: keeping every word. The cost is that a rare query word (for example a single unusual title) is ignored, and the tool says so.",
+   "id": "demo-museum-search-lab-decisions#11",
+   "words": 65
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 11. One copy of the sample file",
+   "title": "11. One copy of the sample file",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: the page loads ../data/sample.json, so you serve the repo root and open /web/. Why: two copies can drift apart. Rejected: a copy inside web/, and embedding the data in the page, which would work from a plain file but double the data.",
+   "id": "demo-museum-search-lab-decisions#12",
+   "words": 43
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 12. Model file is committed, and a test checks it is current",
+   "title": "12. Model file is committed, and a test checks it is current",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: web/model.json is stored in the repo. A test rebuilds the model and compares (to within 0.0001). Why: the page should work after a clone with no build step. The test catches a stale file. Rejected: building the model in the browser (the SVD is slow in JavaScript on every page load, and the page would need the whole fit code).",
+   "id": "demo-museum-search-lab-decisions#13",
+   "words": 61
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 13. Fetch script keeps public-domain records only",
+   "title": "13. Fetch script keeps public-domain records only",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: ask the API for isPublicDomain=true and check the field again on each record. Why: the data is CC0, but the museum notes that some listed works are under copyright. Keeping only public-domain records avoids any doubt. Rejected: using all records the API returns.",
+   "id": "demo-museum-search-lab-decisions#14",
+   "words": 44
+  },
+  {
+   "source": "demo-museum-search-lab-decisions",
+   "label": "Demo museum-search-lab · decision log · 14. Data is a convenience sample, and says so",
+   "title": "14. Data is a convenience sample, and says so",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DECISIONS.md",
+   "kind": "demo",
+   "text": "Decision: choose records by 18 search words, not at random. DATA.md states this and that some types are over-represented. Why: it gives a mix of object types that makes \"less of this\" queries meaningful. Rejected: a random sample from the whole collection. Most random records would share few words, so the search would show little.",
+   "id": "demo-museum-search-lab-decisions#15",
+   "words": 55
+  },
+  {
+   "source": "demo-museum-search-lab-data",
+   "label": "Demo museum-search-lab · data notes · Source",
+   "title": "Source",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Object records from The Metropolitan Museum of Art Open Access API. Documentation: https://metmuseum.github.io/. Search endpoint used: https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=<word>&hasImages=true&isPublicDomain=true&limit=26&offset=0. Object endpoint used: https://collectionapi.metmuseum.org/public/collection/v1/objects/<objectID>. The older v1/search endpoint was scheduled for retirement on 2026-10-01 per the documentation, so this repo uses v1.1/search. The object endpoint is unchanged.",
+   "id": "demo-museum-search-lab-data#0",
+   "words": 44
+  },
+  {
+   "source": "demo-museum-search-lab-data",
+   "label": "Demo museum-search-lab · data notes · Licence",
+   "title": "Licence",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "The museum states on the documentation page that it has waived copyright and related rights to the dataset under Creative Commons Zero (CC0). Licence text: https://creativecommons.org/publicdomain/zero/1.0/ Credit is not required under CC0. Suggested credit used in this repo: > Data: The Metropolitan Museum of Art, New York. Open Access, Creative Commons Zero (CC0). https://www.metmuseum.org/ The museum also notes that some records describe works that are still under copyright. This repo keeps only records where the API field isPublicDomain is true.",
+   "id": "demo-museum-search-lab-data#1",
+   "words": 80
+  },
+  {
+   "source": "demo-museum-search-lab-data",
+   "label": "Demo museum-search-lab · data notes · What is in data/sample.json",
+   "title": "What is in data/sample.json",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Fetched on 2026-11-17 with python -m museum_search.fetch_data. 315 records, sorted by object ID (range 229 to 774458). 108 of the 315 records have at least one tag. The rest have an empty tag list. Each record keeps these fields, copied from the API with extra spaces removed: id (from objectID), title, type (from objectName), culture, medium, tags (the term of each tag), department, and url (from objectURL, a link to the museum's page for that object). No other field is stored. Images are not stored or loaded.",
+   "id": "demo-museum-search-lab-data#2",
+   "words": 87
+  },
+  {
+   "source": "demo-museum-search-lab-data",
+   "label": "Demo museum-search-lab · data notes · How the sample was chosen",
+   "title": "How the sample was chosen",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "The fetch script runs 18 search words (vase, sword, painting, textile, chair, necklace, bowl, print, sculpture, helmet, ring, tapestry, clock, coin, mask, armor, dress, fan). For each word it takes up to the first 26 matching object IDs from the search result. It then downloads each object, keeps it if isPublicDomain is true and the title is not empty, and stops at 400 records. Here 315 were kept.",
+   "id": "demo-museum-search-lab-data#3",
+   "words": 68
+  },
+  {
+   "source": "demo-museum-search-lab-data",
+   "label": "Demo museum-search-lab · data notes · How the sample was chosen",
+   "title": "How the sample was chosen",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "This is a convenience sample, not a random or balanced sample. Some object types (bowls, coins, helmets, vases, armor) are over-represented because they were search words. A new run may return a different set, because the museum updates its records and search ranking.",
+   "id": "demo-museum-search-lab-data#4",
+   "words": 43
+  },
+  {
+   "source": "demo-museum-search-lab-data",
+   "label": "Demo museum-search-lab · data notes · Changing the data",
+   "title": "Changing the data",
+   "url": "https://github.com/shreyansh012/museum-search-lab/blob/main/DATA.md",
+   "kind": "demo",
+   "text": "Any file with the same fields works: python -m museum_search search silk --data path/to/file.json. After replacing data/sample.json, run python -m museum_search export-web so the web page matches, and run the tests.",
+   "id": "demo-museum-search-lab-data#5",
+   "words": 31
+  },
+  {
+   "source": "meta-about",
+   "label": "About this assistant",
+   "title": "What this assistant knows",
+   "url": "https://shreyansh012.github.io/",
+   "kind": "meta",
+   "text": "This assistant answers questions about Shreyansh Arora using only his public pages. Its sources are his website, his LinkedIn text, his essay, his GitHub profile and his five demo repositories. Nothing else is indexed. Private documents are not in the index.",
+   "id": "meta-about#0",
+   "words": 41
+  },
+  {
+   "source": "meta-pipeline",
+   "label": "About this assistant",
+   "title": "How a question is answered",
+   "url": "https://shreyansh012.github.io/",
+   "kind": "meta",
+   "text": "Each question goes through the same steps. First the question is cleaned up and expanded. Then it is searched by keywords with BM25 and by meaning with sentence embeddings. The two ranked lists are merged with reciprocal rank fusion. A cross-encoder then reads the question and each top candidate together and re-scores them. A gate checks whether the best evidence is strong enough. If it is, the answer is built from the evidence and cites its sources. If it is not, the assistant says it does not know.",
+   "id": "meta-pipeline#0",
+   "words": 88
+  },
+  {
+   "source": "meta-honesty",
+   "label": "About this assistant",
+   "title": "Why it refuses",
+   "url": "https://shreyansh012.github.io/",
+   "kind": "meta",
+   "text": "The assistant is built to fail honestly. If the evidence is weak, it refuses instead of guessing. Answers are made of quoted sentences from the sources. Any number or title in a generated answer must appear in the retrieved text, or the answer is replaced by the quoted version. Questions about private details, such as a phone number or a client name, get a refusal because that information is not in the index.",
+   "id": "meta-honesty#0",
+   "words": 73
+  },
+  {
+   "source": "meta-browser",
+   "label": "About this assistant",
+   "title": "Where it runs",
+   "url": "https://shreyansh012.github.io/",
+   "kind": "meta",
+   "text": "The whole system runs in the visitor's browser. The question is never sent to a server and nothing is logged. The embedding model is all-MiniLM-L6-v2 and the reranker is ms-marco-MiniLM-L-6-v2. Both are open source and are cached after the first load. An optional small language model, Qwen2.5 0.5B Instruct, can write the answer text when the browser can run it.",
+   "id": "meta-browser#0",
+   "words": 60
+  },
+  {
+   "source": "meta-eval",
+   "label": "About this assistant",
+   "title": "How it is tested",
+   "url": "https://shreyansh012.github.io/",
+   "kind": "meta",
+   "text": "The assistant is tested on a frozen set of questions with known answers. Each question names the sources that must be retrieved, and some questions must be refused. The page can run this evaluation live and shows recall, mean reciprocal rank and refusal accuracy against pass bars. The work is AI-assisted, with tests and review gates.",
+   "id": "meta-eval#0",
+   "words": 56
+  },
+  {
+   "source": "profile-timeline",
+   "label": "Career timeline",
+   "title": "Roles and education in order",
+   "url": "https://shreyansh012.github.io/",
+   "kind": "meta",
+   "text": "Career timeline. Shreyansh Arora is a software engineer at Elastiq AI since Nov 2024. Before that he was a software developer at Orgzit from Jan 2023 to Nov 2024. He was a DevOps intern at Xebia from Jul to Sep 2022. He studied at SRM University for a B.Tech in Computer Science with a DevOps specialisation, from 2019 to 2023. He holds the Google Cloud Professional Data Engineer certification.",
+   "id": "profile-timeline#0",
+   "words": 69
+  }
+ ]
+}

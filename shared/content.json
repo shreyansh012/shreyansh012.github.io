@@ -1,0 +1,322 @@
+{
+ "_note": "Website-tier content only. Copied from the live site. Do not add claims or numbers.",
+ "name": "Shreyansh Arora",
+ "handle": "shreyansh012",
+ "site": "https://shreyansh012.github.io",
+ "eyebrow": "Software engineer · RAG · search · data pipelines",
+ "headline": "Engineering AI systems you can trust.",
+ "lead": "I build ingestion and retrieval systems. I also build the checks that catch a pipeline that is green but lying.",
+ "employment": "Software Engineer at Elastiq AI, since 2024.",
+ "work_intro": "Each card carries a chip. The chip says how I can back the claim. All 2026 work here is AI-assisted, with tests and review gates.",
+ "facts": [
+  {
+   "big": "Over a million",
+   "small": "tickets in an ingestion project I worked on"
+  },
+  {
+   "big": "Millions",
+   "small": "of lines of code in the code base I worked on"
+  },
+  {
+   "big": "About two thirds smaller",
+   "small": "the application's container image, which I helped cut"
+  },
+  {
+   "big": "Hundreds",
+   "small": "of pull requests reviewed before merge"
+  }
+ ],
+ "facts_note": "Numbers are rounded on purpose. Some are my own account of the work, not a record I can show.",
+ "evidence_legend": [
+  {
+   "chip": "measured",
+   "text": "A run or a test gave a result I can show."
+  },
+  {
+   "chip": "documented",
+   "text": "A written design, pull request or record backs it."
+  },
+  {
+   "chip": "demo",
+   "text": "You can run it yourself in a public repo. Each demo repo has tests you can run."
+  }
+ ],
+ "work": [
+  {
+   "title": "Ingestion that restarts where it stopped",
+   "paragraphs": [
+    "I built a code-ingestion pipeline on Argo Workflows. Parsing, embedding and indexing are separate stages. Embedding is the paid step that turns text into numbers for search. If a worker crashes, the paid work is kept, and the restart picks up where it stopped."
+   ],
+   "evidence": [
+    "documented",
+    "demo"
+   ],
+   "hops": []
+  },
+  {
+   "title": "Never pay for the same embedding twice",
+   "paragraphs": [
+    "Each piece of text gets an id built from its content. Vectors are reused across versions, behind a guard that checks the model is the same. Progress is saved in safe steps. I also fixed a bug that re-embedded a whole set of unchanged documents. A re-run on unchanged data reused the stored vectors in one documented run, which I did with a colleague."
+   ],
+   "evidence": [
+    "documented"
+   ],
+   "hops": []
+  },
+  {
+   "title": "Search that filters first",
+   "paragraphs": [
+    "I directed the redesign of a vector search index for a code library with many versions. It holds hundreds of thousands of chunks. Vectors are half size, and filters now run inside the vector query. Before, filters ran after the nearest hits were fetched, so narrow searches returned almost nothing. The rebuild script shows a dry run first."
+   ],
+   "evidence": [
+    "documented"
+   ],
+   "hops": []
+  },
+  {
+   "title": "Answers that get graded",
+   "paragraphs": [
+    "I built an evaluation suite for code answers. It has frozen question sets, must-mention checks, checks for made-up file paths and checks for tools that do not exist. A pass bar decides each result. I reported an honest first pass, then a fix cycle."
+   ],
+   "evidence": [
+    "measured",
+    "demo"
+   ],
+   "hops": []
+  },
+  {
+   "title": "Code tools for AI agents",
+   "paragraphs": [
+    "I built tools that let an AI agent trace a flow, find what a change reaches, fetch source and search exact text. Every tool has hard limits and says why it stopped. A routing rule sends code questions to the code tools. Before the rule, sampled code questions had used the wrong tools. Extraction workers for Java, TypeScript, JavaScript and C# feed one code graph behind them."
+   ],
+   "evidence": [
+    "measured",
+    "demo"
+   ],
+   "hops": [
+    {
+     "text": "report screen → /reports route",
+     "label": "proven"
+    },
+    {
+     "text": "/reports route → build_report()",
+     "label": "by convention"
+    },
+    {
+     "text": "build_report() → old export job",
+     "label": "unknown"
+    }
+   ]
+  },
+  {
+   "title": "Failures that looked like success",
+   "paragraphs": [
+    "I found and fixed runs that said success after they had failed. Nightly search-index backups had never worked. An access error stayed hidden because the success test searched the log for the word \"error\". Loads showed success with empty data. A failed parse wiped data. A workflow said it passed after a failure. Retries never ran."
+   ],
+   "evidence": [
+    "documented"
+   ],
+   "hops": []
+  },
+  {
+   "title": "Delivery that fails closed",
+   "paragraphs": [
+    "I packaged the product for customer-hosted delivery. The release pipeline fails closed: a check that cannot run counts as a failure. Each check has a self-test that plants a mistake to prove the check rejects it."
+   ],
+   "evidence": [
+    "documented"
+   ],
+   "hops": []
+  },
+  {
+   "title": "A model deploy with a gate",
+   "paragraphs": [
+    "I built a Vertex AI pipeline on a public BigQuery dataset. It prepares the data, trains a simple model, tests it and registers it. A new model goes live only if it beats the old one. Models and scores are versioned."
+   ],
+   "evidence": [
+    "documented",
+    "demo"
+   ],
+   "hops": []
+  }
+ ],
+ "skills_intro": "Each skill sits at one level. I keep a skill out of the list when I have not done real work with it.",
+ "skills": {
+  "deep": {
+   "what": "I have built and fixed real systems with these.",
+   "items": [
+    {
+     "name": "Python",
+     "note": "async with trio, Flask, Pydantic, Alembic"
+    },
+    {
+     "name": "Argo Workflows",
+     "note": "ingestion templates"
+    },
+    {
+     "name": "Kubernetes and Helm",
+     "note": ""
+    },
+    {
+     "name": "RAG ingestion and retrieval",
+     "note": ""
+    },
+    {
+     "name": "PostgreSQL",
+     "note": "advisory locks, row-level security"
+    },
+    {
+     "name": "OpenSearch vector search",
+     "note": ""
+    }
+   ]
+  },
+  "strong": {
+   "what": "Each one has real work behind it.",
+   "items": [
+    {
+     "name": "Terraform on AWS",
+     "note": ""
+    },
+    {
+     "name": "AWS Bedrock",
+     "note": ""
+    },
+    {
+     "name": "Java",
+     "note": ""
+    },
+    {
+     "name": "Compiler APIs for code analysis",
+     "note": "Eclipse JDT, TypeScript compiler API, Roslyn"
+    },
+    {
+     "name": "LLM agent tools and MCP",
+     "note": ""
+    },
+    {
+     "name": "Docker, GitHub Actions and Bash",
+     "note": ""
+    },
+    {
+     "name": "Testing with property and golden tests",
+     "note": ""
+    },
+    {
+     "name": "Google Cloud ML",
+     "note": "Vertex AI Pipelines, BigQuery, Cloud Storage"
+    },
+    {
+     "name": "Auth and security",
+     "note": "OIDC, JWT, Keycloak"
+    },
+    {
+     "name": "Connectors for Jira, Confluence, SVN and GitLab",
+     "note": ""
+    }
+   ]
+  },
+  "used": {
+   "what": "I have worked with these, but I am not an expert.",
+   "items": [
+    {
+     "name": "React",
+     "note": ""
+    },
+    {
+     "name": "FastAPI",
+     "note": ""
+    },
+    {
+     "name": "Neo4j and Cypher",
+     "note": "a first integration and a prototype"
+    },
+    {
+     "name": "GraphQL",
+     "note": ""
+    },
+    {
+     "name": "C# and .NET",
+     "note": ""
+    },
+    {
+     "name": "PyArrow and DuckDB",
+     "note": ""
+    },
+    {
+     "name": "Redis",
+     "note": ""
+    },
+    {
+     "name": "SonarQube and AI review bots",
+     "note": ""
+    },
+    {
+     "name": "GitHub Copilot and Claude Code, as tools",
+     "note": ""
+    },
+    {
+     "name": "Cloud SQL and other hosted databases",
+     "note": "evaluation and planning only"
+    }
+   ]
+  }
+ },
+ "how_i_work": "How I work: AI-assisted, with tests and review gates. I direct the work, decide, review, merge and apply. I review my own pull requests as if someone else wrote them. I write the test first.",
+ "certification": {
+  "name": "Google Cloud Professional Data Engineer",
+  "issued": "Jan 2025",
+  "expires": "Jan 2027",
+  "url": "https://www.credly.com/earner/earned/badge/822e6e19-30e1-4149-afbc-f03135c11e09"
+ },
+ "demos_intro": "Original code and public data only. Each demo is AI-assisted, with tests and review gates. Each one has tests and a decision log.",
+ "demos": [
+  {
+   "name": "fan-out-ingest",
+   "url": "https://github.com/shreyansh012/fan-out-ingest",
+   "text": "A pipeline that fans work out across many workers and restarts where it stopped. Built on synthetic data. The Argo file is documentation only."
+  },
+  {
+   "name": "code-graph-lab",
+   "url": "https://github.com/shreyansh012/code-graph-lab",
+   "text": "Links between pieces of code that say how sure they are: proven, by convention or unknown. Built on a public sample app."
+  },
+  {
+   "name": "rag-eval-bench",
+   "url": "https://github.com/shreyansh012/rag-eval-bench",
+   "text": "Pass bars and a no-regression gate for retrieval answers. Built on public documents."
+  },
+  {
+   "name": "vertex-gate",
+   "url": "https://github.com/shreyansh012/vertex-gate",
+   "text": "A model deploy on Vertex AI that goes live only when its score beats the last version. The gate logic has tests. The Vertex AI files are documentation only."
+  },
+  {
+   "name": "museum-search-lab",
+   "url": "https://github.com/shreyansh012/museum-search-lab",
+   "text": "Search with a \"less of this\" option. Built on public museum data."
+  }
+ ],
+ "essay": {
+  "title": "Pipelines that lie",
+  "url": "https://shreyansh012.github.io/notes/pipelines-that-lie.html",
+  "text": "An essay about failures that looked like success, and how to catch them."
+ },
+ "contact": {
+  "intro": "Email is the best way to reach me.",
+  "email": "arorashreyansh02@gmail.com"
+ },
+ "footer": [
+  "AI-assisted, with tests and review gates.",
+  "No cookies. No tracking. Fonts are served from this site."
+ ],
+ "links": {
+  "github": "https://github.com/shreyansh012",
+  "linkedin": "https://www.linkedin.com/in/shreyansh-arora"
+ },
+ "education": "SRM University. B.Tech, Computer Science, DevOps specialisation. 2019 to 2023.",
+ "honors": [
+  "X-Mirage Quizathon, 1st place, Xebia, Nov 2022.",
+  "Ace of Initiatives Award (DevOps Intern), Xebia, Jul 2022."
+ ]
+}
